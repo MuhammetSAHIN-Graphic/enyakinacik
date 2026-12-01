@@ -1,0 +1,32 @@
+---
+import Duzen from '../layouts/Duzen.astro';
+import { durum, iller, TUM_ILLER } from '../lib/veri.js';
+import { tarihYazi, saatYazi, slugYap } from '../lib/metin.js';
+
+const kapsanan = new Set(iller.map((i) => i.ad));
+const eksik = TUM_ILLER.filter((i) => !kapsanan.has(i));
+const odalar = Object.values(durum.odalar).sort((a, b) => a.ad.localeCompare(b.ad, 'tr'));
+---
+<Duzen
+  baslik="Kapsam ve Kaynaklar – Hangi İllerin Nöbetçi Eczaneleri Var?"
+  aciklama={`Sitede ${iller.length} ilin nöbetçi eczaneleri yer alıyor. Hangi eczacı odasından ne zaman veri alındığını görün.`}
+  kirinti={[{ ad: 'Kapsam', url: '/kapsam/' }]}
+>
+  <h1>Kapsam ve kaynaklar</h1>
+  <p class="giris">Nöbet listeleri, eczacı odalarının herkese açık yayımladığı resmi listelerden saatte bir otomatik alınır.</p>
+  <h2>Veri alınan eczacı odaları ({odalar.length})</h2>
+  <ul class="izgara" style="grid-template-columns: 1fr">
+    {odalar.map((o) => (
+      <li>
+        <a href={o.site} rel="nofollow noopener" target="_blank" style="display:block">
+          <b>{o.ad}</b> — {(o.iller ?? []).join(', ')}<br />
+          <small>{o.basarili ? `Son güncelleme: ${tarihYazi(o.zaman, { gun: false })} ${saatYazi(o.zaman)} (${o.sayi} eczane)` : `Son denemede liste alınamadı (${saatYazi(o.zaman)}).`}</small>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <h2>Nöbet listesi otomatik alınamayan iller ({eksik.length})</h2>
+  <ul class="izgara kucuk">
+    {eksik.map((i) => <li><a href={`/${slugYap(i)}/`}>{i}</a></li>)}
+  </ul>
+</Duzen>

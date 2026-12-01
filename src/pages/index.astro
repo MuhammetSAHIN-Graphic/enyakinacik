@@ -1,0 +1,70 @@
+---
+import Duzen from '../layouts/Duzen.astro';
+import Arama from '../components/Arama.astro';
+import Konum from '../components/Konum.astro';
+import { iller, tumNobetciler, BUGUN, GUNCELLEME, TUM_ILLER } from '../lib/veri.js';
+import { tarihYazi, saatYazi, slugYap } from '../lib/metin.js';
+
+const gunAy = tarihYazi(BUGUN, { gun: false, yil: false });
+const ilSayac = new Map();
+for (const k of tumNobetciler) ilSayac.set(k.ilSlug, (ilSayac.get(k.ilSlug) ?? 0) + 1);
+const ilceSayisi = iller.reduce((t, il) => t + il.ilceler.length, 0);
+const kapsanan = new Set(iller.map((i) => i.ad));
+const digerIller = TUM_ILLER.filter((ad) => !kapsanan.has(ad));
+const sss = [
+  ['Nöbetçi eczane nedir?', 'Eczaneler normal çalışma saatleri dışında (akşam, gece, hafta sonu ve bayramlarda) sırayla açık kalır. O gün açık olan eczaneye nöbetçi eczane denir; listeyi her ilin eczacı odası belirler ve yayımlar.'],
+  ['Nöbet saat kaçta başlar, kaçta biter?', "Çoğu ilde nöbet akşam mesai bitiminde (genellikle 18:30–19:00) başlar ve ertesi sabah 08:30–09:00'a kadar sürer. Hafta sonu ve bayramlarda gün boyu sürebilir. Bazı ilçelerde nöbet gece 24:00'te biter; listede yazıyorsa kartta gösterilir."],
+  ['En yakın nöbetçi eczaneyi nasıl bulurum?', '"En yakın nöbetçi eczane" düğmesine dokunun; tarayıcınız konum izni ister. İzin verirseniz size en yakın nöbetçi eczaneler mesafesiyle sıralanır. Konumunuz yalnızca cihazınızda kullanılır, kaydedilmez.'],
+  ['Gece eczaneye gitmeden önce ne yapmalıyım?', "Gitmeden önce eczaneyi telefonla arayın. Reçeteniz, kimliğiniz ve varsa e-reçete numaranız yanınızda olsun. Acil sağlık durumlarında 112'yi arayın."],
+];
+const ld = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: sss.map(([s, c]) => ({ '@type': 'Question', name: s, acceptedAnswer: { '@type': 'Answer', text: c } })) }];
+---
+<Duzen
+  baslik={`Nöbetçi Eczane ${gunAy} – Bugün Açık Nöbetçi Eczaneler (Tüm Türkiye)`}
+  aciklama={`${gunAy} nöbetçi eczaneler: ${iller.length} ilde ${tumNobetciler.length} nöbetçi eczanenin adresi, telefonu ve yol tarifi. Size en yakın nöbetçi eczaneyi bulun; listeler saatte bir güncellenir.`}
+  ld={ld}
+>
+  <Fragment slot="kahraman">
+    <div class="cipler">
+      <span class="cip">📅 {tarihYazi(BUGUN, { yil: false })}</span>
+      <span class="cip">🔄 {saatYazi(GUNCELLEME)} güncellendi</span>
+      <span class="cip" data-durum-cip></span>
+    </div>
+    <h1>Bugün nöbetçi eczaneler</h1>
+    <p class="giris">Gece açık eczaneyi saniyeler içinde bulun: ilinizi ya da ilçenizi yazın veya size en yakın nöbetçi eczaneyi konumunuzla görün.</p>
+    <div class="eylem">
+      <Arama />
+      <Konum />
+    </div>
+    <p class="konum-mesaj" id="konum-mesaj"></p>
+    <div class="ozet">
+      <div><b>{tumNobetciler.length}</b><small>nöbetçi eczane</small></div>
+      <div><b>{iller.length}</b><small>il</small></div>
+      <div><b>{ilceSayisi}</b><small>ilçe</small></div>
+      <div><b>Saatte bir</b><small>otomatik güncelleme</small></div>
+    </div>
+  </Fragment>
+
+  <div id="yakin"></div>
+
+  <h2>İllere göre nöbetçi eczaneler</h2>
+  <ul class="izgara">
+    {iller.map((il) => (
+      <li><a href={`/${il.slug}/`}><span>{il.ad}</span>{ilSayac.get(il.slug) ? <span class="sayi">{ilSayac.get(il.slug)}</span> : null}</a></li>
+    ))}
+  </ul>
+
+  {digerIller.length > 0 && (
+    <>
+      <h2>Diğer iller: nöbet listesi nereden öğrenilir?</h2>
+      <ul class="izgara kucuk">
+        {digerIller.map((ad) => <li><a href={`/${slugYap(ad)}/`}>{ad}</a></li>)}
+      </ul>
+    </>
+  )}
+
+  <section class="sss">
+    <h2>Sık sorulan sorular</h2>
+    {sss.map(([s, c]) => (<><h3>{s}</h3><p>{c}</p></>))}
+  </section>
+</Duzen>

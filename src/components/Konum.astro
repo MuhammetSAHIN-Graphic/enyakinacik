@@ -1,0 +1,57 @@
+---
+// "Bana en yakın nöbetçi eczane" düğmesi. Konum yalnızca tarayıcıda kullanılır, sunucuya gönderilmez.
+interface Props { metin?: string }
+const { metin = 'En yakın nöbetçi eczane' } = Astro.props;
+---
+<button class="konum-dugme" type="button" data-konum>📍 {metin}</button>
+<script>
+  type Kayit = [string, string, string, number, number, string, string, string];
+  const R = 6371;
+  const uzaklik = (a: number, b: number, c: number, d: number) => {
+    const r = Math.PI / 180;
+    const x = Math.sin(((c - a) * r) / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin(((d - b) * r) / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(x));
+  };
+  const km = (u: number) => (u < 1 ? `${Math.round(u * 1000)} m` : `${u.toFixed(u < 10 ? 1 : 0)} km`);
+  const kacis = (s: string) => s.replace(/[&<>"]/g, (h) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[h]!);
+  const telYazi = (t: string) => (t.length === 11 ? `${t.slice(0, 4)} ${t.slice(4, 7)} ${t.slice(7, 9)} ${t.slice(9)}` : t);
+
+  document.querySelectorAll<HTMLButtonElement>('[data-konum]').forEach((dugme) => {
+    dugme.addEventListener('click', () => {
+      const mesaj = document.getElementById('konum-mesaj');
+      const hedef = document.getElementById('yakin');
+      const yaz = (m: string) => { if (mesaj) mesaj.textContent = m; };
+      if (!navigator.geolocation) return yaz('Tarayıcınız konum özelliğini desteklemiyor; ilinizi arama kutusuna yazın.');
+      dugme.disabled = true;
+      yaz('Konumunuz alınıyor…');
+      navigator.geolocation.getCurrentPosition(
+        async (p) => {
+          const { latitude: e, longitude: b } = p.coords;
+          // Sayfadaki kartlara mesafe yaz
+          document.querySelectorAll<HTMLElement>('.eczane[data-lat]').forEach((k) => {
+            const m = k.querySelector('.mesafe');
+            if (m) m.textContent = km(uzaklik(e, b, +k.dataset.lat!, +k.dataset.lng!));
+          });
+          try {
+            const r = await fetch('/eczaneler.json');
+            const { d } = (await r.json()) as { d: Kayit[] };
+            const en = d.map((x) => ({ x, u: uzaklik(e, b, x[3], x[4]) })).sort((a, c) => a.u - c.u).slice(0, 6);
+            if (hedef && en.length) {
+              hedef.innerHTML =
+                `<h2>Size en yakın nöbetçi eczaneler</h2><div class="kartlar">` +
+                en.map(({ x, u }) => `<article class="eczane"><span class="mesafe">${km(u)}</span><h3>${kacis(x[0])}</h3><a class="yer" href="${x[7]}">${kacis(x[2] === 'Merkez' ? x[1] + ' Merkez' : x[2] + ', ' + x[1])}</a>${x[6] ? `<p>${kacis(x[6])}</p>` : ''}<div class="dugmeler">${x[5] ? `<a class="dugme ara" href="tel:${x[5]}">📞 ${telYazi(x[5])}</a>` : ''}<a class="dugme" target="_blank" rel="nofollow noopener" href="https://www.google.com/maps/dir/?api=1&destination=${x[3]},${x[4]}">🧭 Yol tarifi</a></div></article>`).join('') +
+                `</div>`;
+              hedef.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+            yaz(en[0] && en[0].u > 60 ? 'Yakınınızdaki ilin listesi henüz sitemizde yok; en yakın bilinen nöbetçiler gösterildi.' : 'Konumunuz yalnızca bu cihazda kullanıldı, kaydedilmedi.');
+          } catch {
+            yaz('Liste yüklenemedi; lütfen sayfayı yenileyin.');
+          }
+          dugme.disabled = false;
+        },
+        () => { dugme.disabled = false; yaz('Konum izni verilmedi. İlinizi ya da ilçenizi arama kutusuna yazabilirsiniz.'); },
+        { enableHighAccuracy: false, timeout: 15000, maximumAge: 300000 },
+      );
+    });
+  });
+</script>

@@ -1,0 +1,22 @@
+{
+  "name": "nobetci-eczane",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Türkiye nöbetçi eczaneleri: il ve ilçe bazında güncel liste.",
+  "scripts": {
+    "dev": "astro dev --port 4350",
+    "veri": "node scripts/veri-cek.mjs",
+    "build": "astro build",
+    "preview": "astro preview --port 4350",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.5",
+    "astro": "^7.4.12"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.0"
+  }
+}

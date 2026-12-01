@@ -1,0 +1,60 @@
+1|İstanbul Eczacı Odası|https://istanbuleczaciodasi.org.tr/|İstanbul, Yalova
+2|Ankara Eczacı Odası|https://aeo.org.tr/|Ankara, Kırıkkale
+3|İzmir Eczacı Odası|https://izmireczaciodasi.org.tr/|İzmir
+4|Adana Eczacı Odası|https://adanaeo.org.tr/|Adana
+5|Konya Eczacı Odası|https://keo.org.tr/|Konya
+6|Samsun Eczacı Odası|https://samsuneczaciodasi.org.tr/|Samsun, Sinop
+7|Bursa Eczacı Odası|https://beo.org.tr/|Bursa
+8|Gaziantep Eczacı Odası|https://gaziantepeczaciodasi.com/|Gaziantep, Kilis
+9|Eskişehir Eczacı Odası|https://eskisehireo.org.tr/|Bilecik, Eskişehir
+10|Antalya Eczacı Odası|https://antalyaeo.org.tr/|Antalya
+11|Diyarbakır Eczacı Odası|https://diyarbakireo.org.tr/|Diyarbakır
+12|Kayseri Eczacı Odası|https://kayserieo.org.tr/|Kayseri
+13|Erzurum Eczacı Odası|https://erzurumeo.org.tr/|Ardahan, Bayburt, Erzurum, Iğdır, Kars
+14|Kahramanmaraş Eczacı Odası|https://kahramanmaraseo.org.tr/|Kahramanmaraş
+15|Isparta Eczacı Odası|https://ispartaeo.org.tr/|Isparta
+16|Denizli Eczacı Odası|https://denizlieczaciodasi.org.tr/|Denizli
+17|Zonguldak Eczacı Odası|https://zeo.org.tr/|Bartın, Zonguldak
+18|Trabzon Eczacı Odası|https://trabzoneczaciodasi.org.tr/|Artvin, Gümüşhane, Trabzon
+19|Tekirdağ Eczacı Odası|https://teo.org.tr/|Tekirdağ
+20|Sakarya Eczacı Odası|https://seo.org.tr/|Bolu, Sakarya
+21|Aydın Eczacı Odası|https://aydineczaciodasi.org.tr/|Aydın
+22|Malatya Eczacı Odası|https://malatyaeczaciodasi.org.tr/|Malatya
+23|Elazığ Eczacı Odası|https://elazigeczaciodasi.org.tr/|Bingöl, Elazığ, Tunceli
+24|Ordu Eczacı Odası|https://ordueczaciodasi.org.tr/|Ordu
+25|Mersin Eczacı Odası|https://mersineczaciodasi.org.tr/|Mersin
+26|Kastamonu Eczacı Odası|https://kastamonueo.org.tr/|Çankırı, Karabük, Kastamonu
+27|Şanlıurfa Eczacı Odası|https://sanliurfaeo.org.tr/|Şanlıurfa
+28|Hatay Eczacı Odası|https://hatayeo.org.tr/|Hatay
+29|Manisa Eczacı Odası|https://manisaeczaciodasi.org.tr/|Manisa
+30|Balıkesir Eczacı Odası|https://balikesireczaciodasi.org.tr/|Balıkesir
+31|Kocaeli Eczacı Odası|https://kocaelieo.org.tr/|Kocaeli
+32|Muğla Eczacı Odası|https://muglaeczaciodasi.org.tr/|Muğla
+33|Afyonkarahisar Eczacı Odası|https://afyoneczaciodasi.org.tr/|Afyonkarahisar
+34|Aksaray Eczacı Odası|https://aksarayeo.org.tr/|Aksaray, Kırşehir
+35|Kütahya Eczacı Odası|https://kutahyaeo.org.tr/|Kütahya
+36|Çanakkale Eczacı Odası|https://canakkaleeo.org.tr/|Çanakkale
+37|Sivas Eczacı Odası|https://sivaseo.org.tr/|Sivas
+38|Van Eczacı Odası|https://vaneczaciodasi.org.tr/|Bitlis, Hakkari, Van
+39|Edirne Eczacı Odası|https://edirneeo.org.tr/|Edirne
+40|Kırklareli Eczacı Odası|https://kirklarelieo.org.tr/|Kırklareli
+41|Tokat Eczacı Odası|https://tokateo.org/|Tokat
+42|Giresun Eczacı Odası|https://giresuneczaciodasi.org.tr/|Giresun
+43|Mardin Eczacı Odası|https://mardineczaciodasi.org.tr/|Mardin
+44|Batman Eczacı Odası|https://batmaneczaciodasi.org.tr/|Batman, Muş
+45|Çorum Eczacı Odası|https://corumeo.org.tr/|Çorum
+46|Uşak Eczacı Odası|https://usakeczaciodasi.org.tr/|Uşak
+47|Amasya Eczacı Odası|https://amasyaeo.org.tr/|Amasya
+48|Osmaniye Eczacı Odası|https://osmaniyeeczaciodasi.org.tr/|Osmaniye
+49|Yozgat Eczacı Odası|https://yozgateo.org.tr/|Yozgat
+50|Karaman Eczacı Odası|https://karamaneo.org.tr/|Karaman
+51|Adıyaman Eczacı Odası|https://adiyamaneo.org.tr/|Adıyaman
+52|Nevşehir Eczacı Odası|https://nevsehireo.org.tr/|Nevşehir
+53|Niğde Eczacı Odası|https://neo.org.tr/|Niğde
+54|Burdur Eczacı Odası|https://burdureo.org.tr/|Burdur
+55|Ağrı Eczacı Odası|https://agrieo.org.tr/|Ağrı
+56|Erzincan Eczacı Odası|https://erzincaneo.org.tr/|Erzincan
+57|Düzce Eczacı Odası|https://duzceeo.org/|Düzce
+58|Şırnak Eczacı Odası|https://sirnakeo.org.tr/|Şırnak
+59|Siirt Eczacı Odası|https://siirteo.org.tr/|Siirt
+60|Rize Eczacı Odası|https://rizeeczaciodasi.org.tr/|Rize

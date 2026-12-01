@@ -1,0 +1,114 @@
+---
+import '../styles/genel.css';
+import { SITE } from '../config/site.js';
+import { GUNCELLEME, TUM_ILLER } from '../lib/veri.js';
+import { tarihYazi, saatYazi, slugYap } from '../lib/metin.js';
+
+interface Props {
+  baslik: string;
+  aciklama: string;
+  kirinti?: { ad: string; url: string }[];
+  noindex?: boolean;
+  /** Sayfaya eklenecek ek JSON-LD nesneleri */
+  ld?: object[];
+}
+const { baslik, aciklama, kirinti = [], noindex = false, ld = [] } = Astro.props;
+const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const tamBaslik = baslik.includes(SITE.ad) ? baslik : `${baslik} | ${SITE.ad}`;
+const yapilar = [
+  ...(kirinti.length
+    ? [{
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [{ ad: 'Ana sayfa', url: '/' }, ...kirinti].map((k, i) => ({ '@type': 'ListItem', position: i + 1, name: k.ad, item: new URL(k.url, SITE.url).href })),
+      }]
+    : [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.ad, url: SITE.url + '/', inLanguage: 'tr-TR' }]),
+  ...ld,
+];
+const kahramanVar = Astro.slots.has('kahraman');
+---
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tamBaslik}</title>
+    <meta name="description" content={aciklama} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.ad} />
+    <meta property="og:title" content={tamBaslik} />
+    <meta property="og:description" content={aciklama} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="tr_TR" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#0d1b2e" />
+    {yapilar.map((y) => <script type="application/ld+json" set:html={JSON.stringify(y)} />)}
+    {SITE.adsenseKimlik && (
+      <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${SITE.adsenseKimlik}`} crossorigin="anonymous"></script>
+    )}
+  </head>
+  <body>
+    <header class="ust">
+      <div class="kap">
+        <a class="logo" href="/" aria-label={SITE.ad}><span class="amblem" aria-hidden="true">E</span><span>EnYakınAçık<small>.com.tr</small></span></a>
+        <nav><a href="/en-yakin-nobetci-eczane/">En yakın</a><a href="/#ara">Ara</a><a href="/kapsam/">Kapsam</a></nav>
+      </div>
+    </header>
+    {kahramanVar && (
+      <section class="kahraman">
+        <div class="kap">
+          {kirinti.length > 0 && (
+            <nav class="kirinti" aria-label="Konum">
+              <a href="/">Ana sayfa</a>
+              {kirinti.map((k, i) => (
+                <>
+                  <span aria-hidden="true">›</span>
+                  {i === kirinti.length - 1 ? <span>{k.ad}</span> : <a href={k.url}>{k.ad}</a>}
+                </>
+              ))}
+            </nav>
+          )}
+          <slot name="kahraman" />
+        </div>
+      </section>
+    )}
+    <main class="kap">
+      {!kahramanVar && kirinti.length > 0 && (
+        <nav class="kirinti" aria-label="Konum">
+          <a href="/">Ana sayfa</a>
+          {kirinti.map((k) => (<><span aria-hidden="true">›</span><a href={k.url}>{k.ad}</a></>))}
+        </nav>
+      )}
+      <slot />
+    </main>
+    <footer>
+      <div class="kap">
+        <p>
+          Nöbet listeleri il eczacı odalarının internet sitelerinde yayımlanan resmi listelerden saatte bir otomatik derlenir.
+          Son güncelleme: <b>{tarihYazi(GUNCELLEME, { gun: false })} {saatYazi(GUNCELLEME)}</b>. Gitmeden önce eczaneyi
+          arayarak açık olduğunu doğrulamanızı öneririz. Acil durumlarda <b>112</b>'yi arayın.
+        </p>
+        <nav class="il-baglantilari" aria-label="İllere göre nöbetçi eczaneler">
+          {TUM_ILLER.map((ad) => <a href={`/${slugYap(ad)}/`}>{ad} nöbetçi eczane</a>)}
+        </nav>
+        <p><a href="/en-yakin-nobetci-eczane/">En yakın nöbetçi eczane</a><a href="/kapsam/">Kapsam ve kaynaklar</a><a href="/hakkinda/">Hakkında</a><a href="/gizlilik/">Gizlilik</a></p>
+        <p>© {new Date().getFullYear()} {SITE.ad}. Resmi bir kurum sitesi değildir.</p>
+      </div>
+    </footer>
+    <script>
+      // Türkiye saatine göre "şu an nöbet saati mi?" göstergesi (sayfa önceden üretildiği için tarayıcıda hesaplanır)
+      const t = new Date(Date.now() + 3 * 3600e3);
+      const dk = t.getUTCHours() * 60 + t.getUTCMinutes();
+      const gun = t.getUTCDay();
+      const mesai = gun >= 1 && gun <= 5 && dk >= 8 * 60 + 30 && dk < 18 * 60 + 30;
+      document.querySelectorAll<HTMLElement>('[data-durum-cip]').forEach((c) => {
+        c.classList.add(mesai ? 'durum-acik' : 'durum-nobet');
+        c.innerHTML = `<span class="nokta"></span>${
+          mesai ? 'Şu an mesai saati: eczanelerin çoğu açık' : 'Şu an nöbet saati: yalnızca nöbetçi eczaneler açık'
+        }`;
+      });
+    </script>
+  </body>
+</html>

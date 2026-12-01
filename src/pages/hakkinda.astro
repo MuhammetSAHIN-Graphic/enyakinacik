@@ -1,0 +1,12 @@
+---
+import Duzen from '../layouts/Duzen.astro';
+import { SITE } from '../config/site.js';
+---
+<Duzen baslik="Hakkında" aciklama={`${SITE.ad} nedir, nöbet listeleri nereden alınır?`} kirinti={[{ ad: 'Hakkında', url: '/hakkinda/' }]}>
+  <h1>Hakkında</h1>
+  <p>{SITE.ad}, bugün açık nöbetçi eczaneleri il ve ilçe bazında tek yerde göstermek için hazırlanmış bağımsız bir sitedir. Resmi bir kurum ya da eczacı odası sitesi değildir.</p>
+  <h2>Listeler nereden alınır?</h2>
+  <p>Nöbet listelerini her ilin eczacı odası belirler ve kendi internet sitesinde yayımlar. Sitemiz bu herkese açık listeleri saatte bir okur, ilçe ilçe düzenler ve her sayfada kaynağını belirtir. Doğrulama (CAPTCHA) ya da güvenlik duvarı arkasındaki listeler alınmaz.</p>
+  <h2>Bilgiler ne kadar güvenilir?</h2>
+  <p>Bilgiler eczacı odasının yayımladığı listeyle aynıdır, ancak son dakika değişiklikleri olabilir. Gitmeden önce eczaneyi telefonla aramanızı öneririz. Acil sağlık durumlarında 112'yi arayın.</p>
+</Duzen>

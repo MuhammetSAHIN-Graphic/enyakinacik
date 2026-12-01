@@ -1,0 +1,40 @@
+---
+import Duzen from '../../layouts/Duzen.astro';
+import Konum from '../../components/Konum.astro';
+import Arama from '../../components/Arama.astro';
+import { iller, tumNobetciler, BUGUN, GUNCELLEME } from '../../lib/veri.js';
+import { tarihYazi, saatYazi } from '../../lib/metin.js';
+
+const gunAy = tarihYazi(BUGUN, { gun: false, yil: false });
+const sss = [
+  ['En yakın nöbetçi eczane nasıl bulunur?', '"Bana en yakın nöbetçi eczaneyi göster" düğmesine dokunup konum izni verin. Bugünkü nöbet listelerindeki eczaneler size olan kuş uçuşu mesafeye göre sıralanır; yol tarifi düğmesiyle haritada rotayı açabilirsiniz.'],
+  ['Konumum kaydediliyor mu?', 'Hayır. Konumunuz yalnızca tarayıcınızda, mesafeyi hesaplamak için kullanılır; sunucuya gönderilmez ve saklanmaz.'],
+  ['Konum izni vermek istemiyorum, ne yapabilirim?', 'Arama kutusuna ilinizi ya da ilçenizi yazarak o bölgenin nöbetçi eczanelerini listeleyebilirsiniz.'],
+];
+const ld = [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: sss.map(([s, c]) => ({ '@type': 'Question', name: s, acceptedAnswer: { '@type': 'Answer', text: c } })) }];
+---
+<Duzen
+  baslik={`En Yakın Nöbetçi Eczane ${gunAy} – Şu An Açık Yakınımdaki Eczane`}
+  aciklama={`Size en yakın nöbetçi eczaneyi konumunuzla bulun: ${iller.length} ilde ${tumNobetciler.length} nöbetçi eczane, mesafe, telefon ve yol tarifiyle. Konumunuz kaydedilmez.`}
+  kirinti={[{ ad: 'En yakın nöbetçi eczane', url: '/en-yakin-nobetci-eczane/' }]}
+  ld={ld}
+>
+  <Fragment slot="kahraman">
+    <div class="cipler">
+      <span class="cip">📅 {tarihYazi(BUGUN, { yil: false })}</span>
+      <span class="cip">🔄 {saatYazi(GUNCELLEME)} güncellendi</span>
+      <span class="cip" data-durum-cip></span>
+    </div>
+    <h1>En yakın nöbetçi eczane</h1>
+    <p class="giris">Tek dokunuşla size en yakın, şu an nöbetçi olan eczaneleri mesafesiyle görün. Konumunuz yalnızca bu cihazda kullanılır.</p>
+    <div class="eylem"><Konum metin="Bana en yakın nöbetçi eczaneyi göster" /></div>
+    <p class="konum-mesaj" id="konum-mesaj"></p>
+  </Fragment>
+  <div id="yakin"></div>
+  <h2>Konum izni vermeden ara</h2>
+  <Arama />
+  <section class="sss">
+    <h2>Sık sorulan sorular</h2>
+    {sss.map(([s, c]) => (<><h3>{s}</h3><p>{c}</p></>))}
+  </section>
+</Duzen>

@@ -1,0 +1,119 @@
+---
+import Duzen from '../../layouts/Duzen.astro';
+import Arama from '../../components/Arama.astro';
+import EczaneListesi from '../../components/EczaneListesi.astro';
+import Konum from '../../components/Konum.astro';
+import { iller, ilNobetcileri, ilOdasi, BUGUN, GUNCELLEME, TUM_ILLER, DIS_ODALAR, ilceGorunen } from '../../lib/veri.js';
+import { de, tarihYazi, saatYazi, slugYap } from '../../lib/metin.js';
+
+export function getStaticPaths() {
+  const kapsanan = new Set(iller.map((i) => i.ad));
+  const rehber = TUM_ILLER.filter((ad) => !kapsanan.has(ad)).map((ad) => ({
+    params: { il: slugYap(ad) },
+    props: { il: { ad, slug: slugYap(ad), ilceler: [] }, rehber: true },
+  }));
+  return [...iller.map((il) => ({ params: { il: il.slug }, props: { il, rehber: false } })), ...rehber];
+}
+const { il, rehber } = Astro.props;
+const liste = rehber ? [] : ilNobetcileri(il.slug);
+const oda = rehber ? null : ilOdasi(il.ad);
+const dis = DIS_ODALAR[il.ad];
+const gunAy = tarihYazi(BUGUN, { gun: false, yil: false });
+const sayac = new Map();
+for (const k of liste) sayac.set(k.ilceSlug, (sayac.get(k.ilceSlug) ?? 0) + 1);
+const merkez = liste.filter((k) => k.ilce === 'Merkez' || il.ilceler[0]?.slug === k.ilceSlug);
+const sss = [
+  {
+    s: `${de(il.ad)} bugün hangi eczaneler nöbetçi?`,
+    c: liste.length
+      ? `${gunAy} günü ${de(il.ad)} ${liste.length} eczane nöbetçi. ${liste.slice(0, 5).map((k) => `${k.ad} (${ilceGorunen(il.ad, k.ilce)})`).join(', ')}${liste.length > 5 ? ' ve diğerleri' : ''}. Tam liste ilçelere göre bu sayfada.`
+      : `${gunAy} için ${il.ad} nöbet listesi henüz alınamadı. ${oda?.ad ?? 'İl eczacı odası'} sitesine bakabilirsiniz.`,
+  },
+  {
+    s: `${il.ad} nöbetçi eczane listesi ne zaman güncellenir?`,
+    c: `Liste ${oda?.ad ?? 'il eczacı odası'} sitesinden saatte bir otomatik alınır. Son güncelleme ${tarihYazi(GUNCELLEME, { gun: false, yil: false })} ${saatYazi(GUNCELLEME)}. Nöbetler genellikle sabah 08:30–09:00 arasında değişir.`,
+  },
+  {
+    s: `${de(il.ad)} gece açık eczane nasıl bulunur?`,
+    c: `Gece açık olan eczaneler o günün nöbetçi eczaneleridir. İlçenizi seçip en yakın nöbetçi eczaneyi bulun, gitmeden önce telefonla arayarak açık olduğunu doğrulayın.`,
+  },
+];
+const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: sss.map((x) => ({ '@type': 'Question', name: x.s, acceptedAnswer: { '@type': 'Answer', text: x.c } })) };
+---
+{rehber ? (
+  <Duzen
+    baslik={`${il.ad} Nöbetçi Eczane ${gunAy} – Bugün Açık Eczaneler Nasıl Bulunur?`}
+    aciklama={`${il.ad} nöbetçi eczane sorgulama: ${dis?.[0] ?? 'il eczacı odası'} resmi nöbet listesi, gece açık eczane bulma yolları ve size en yakın nöbetçi eczane.`}
+    kirinti={[{ ad: il.ad, url: `/${il.slug}/` }]}
+  >
+    <Fragment slot="kahraman">
+      <div class="cipler"><span class="cip">📅 {tarihYazi(BUGUN, { yil: false })}</span><span class="cip" data-durum-cip></span></div>
+      <h1>{il.ad} nöbetçi eczane</h1>
+      <p class="giris">{il.ad} ilinin nöbet listesini {dis?.[0] ?? 'il eczacı odası'} yayımlar. Bu liste şu an sitemizde otomatik gösterilemiyor; aşağıdaki resmi bağlantıdan bugünkü nöbetçi eczaneleri görebilirsiniz.</p>
+      <div class="eylem"><Arama yer="İl veya ilçe yazın" /><Konum /></div>
+      <p class="konum-mesaj" id="konum-mesaj"></p>
+    </Fragment>
+    <div id="yakin"></div>
+    {dis && (
+      <ul class="izgara uc">
+        <li><a href={dis[1]} rel="nofollow noopener" target="_blank"><span><b>{dis[0]}</b><br /><small>Resmi nöbetçi eczane listesi ↗</small></span></a></li>
+      </ul>
+    )}
+    <h2>{il.ad} nöbetçi eczane nasıl bulunur?</h2>
+    <ol class="adimlar">
+      <li>{dis?.[0] ?? 'İl eczacı odası'} sitesindeki nöbetçi eczaneler sayfasını açın.</li>
+      <li>İlçenizi seçin; o günün nöbetçi eczanelerinin adresi ve telefonu listelenir.</li>
+      <li>Gitmeden önce eczaneyi arayın. e-Devlet'teki "Nöbetçi Eczane Sorgulama" hizmetini de kullanabilirsiniz.</li>
+    </ol>
+    <section class="sss">
+      <h2>Sık sorulan sorular</h2>
+      <h3>Nöbet saat kaçta başlar?</h3>
+      <p>Çoğu ilde nöbet akşam 18:30–19:00'da başlar ve ertesi sabah 08:30–09:00'a kadar sürer. Hafta sonu ve bayramlarda gün boyu sürebilir.</p>
+      <h3>Acil durumda ne yapmalıyım?</h3>
+      <p>Acil sağlık durumlarında 112'yi arayın. Eczaneye gitmeden önce telefonla açık olduğunu doğrulayın.</p>
+    </section>
+    <h2>Nöbet listesi gösterilen iller</h2>
+    <ul class="izgara kucuk">
+      {iller.map((i) => <li><a href={`/${i.slug}/`}>{i.ad}</a></li>)}
+    </ul>
+  </Duzen>
+) : (
+  <Duzen
+    baslik={`${il.ad} Nöbetçi Eczane ${gunAy} – Bugün Açık Nöbetçi Eczaneler (Tüm İlçeler)`}
+    aciklama={`${gunAy} ${il.ad} nöbetçi eczaneleri: ${liste.length} eczanenin adresi, telefonu ve yol tarifi${merkez[0] ? `, merkezde ${merkez[0].ad}` : ''}. ${oda?.ad ?? 'Eczacı odası'} listesinden saatte bir güncellenir.`}
+    kirinti={[{ ad: il.ad, url: `/${il.slug}/` }]}
+    ld={[ld]}
+  >
+    <Fragment slot="kahraman">
+      <div class="cipler">
+        <span class="cip">📅 {tarihYazi(BUGUN, { yil: false })}</span>
+        <span class="cip">🔄 {saatYazi(GUNCELLEME)} güncellendi</span>
+        <span class="cip" data-durum-cip></span>
+      </div>
+      <h1>{il.ad} nöbetçi eczane</h1>
+      <p class="giris">Bugün {de(il.ad)} <b>{liste.length}</b> eczane nöbetçi. İlçenizi seçin ya da size en yakın nöbetçi eczaneyi konumunuzla bulun.</p>
+      <div class="eylem"><Arama yer={`${il.ad} içinde ilçe ara`} /><Konum /></div>
+      <p class="konum-mesaj" id="konum-mesaj"></p>
+    </Fragment>
+
+    <div id="yakin"></div>
+
+    <h2>{il.ad} ilçeleri</h2>
+    <ul class="izgara">
+      {il.ilceler.map((i) => (
+        <li><a href={`/${il.slug}/${i.slug}/`}><span>{ilceGorunen(il.ad, i.ad)}</span>{sayac.get(i.slug) ? <span class="sayi">{sayac.get(i.slug)}</span> : null}</a></li>
+      ))}
+    </ul>
+
+    <h2>Bugün {il.ad} nöbetçi eczaneleri</h2>
+    <EczaneListesi liste={liste} grupla bosMetin={`${il.ad} için bugünkü nöbet listesi alınamadı. ${oda?.ad ?? 'İl eczacı odası'} sitesine bakabilirsiniz.`} />
+
+    <section class="sss">
+      <h2>Sık sorulan sorular</h2>
+      {sss.map((x) => (<><h3>{x.s}</h3><p>{x.c}</p></>))}
+    </section>
+    <p class="not">
+      Kaynak: {oda ? <a href={oda.site} rel="nofollow noopener" target="_blank">{oda.ad}</a> : 'il eczacı odası'}. Nöbet değişiklikleri olabilir; gitmeden önce eczaneyi arayın.
+    </p>
+  </Duzen>
+)}

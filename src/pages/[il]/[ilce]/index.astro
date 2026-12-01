@@ -1,0 +1,94 @@
+---
+import Duzen from '../../../layouts/Duzen.astro';
+import EczaneListesi from '../../../components/EczaneListesi.astro';
+import Konum from '../../../components/Konum.astro';
+import { iller, ilceNobetcileri, ilNobetcileri, ilceRehberi, ilOdasi, BUGUN, GUNCELLEME, ilceGorunen } from '../../../lib/veri.js';
+import { de, tarihYazi, saatYazi } from '../../../lib/metin.js';
+
+export function getStaticPaths() {
+  return iller.flatMap((il) => il.ilceler.map((ilce) => ({ params: { il: il.slug, ilce: ilce.slug }, props: { il, ilce } })));
+}
+const { il, ilce } = Astro.props;
+const ad = ilceGorunen(il.ad, ilce.ad);
+const liste = ilceNobetcileri(il.slug, ilce.slug);
+const oda = ilOdasi(il.ad);
+const gunAy = tarihYazi(BUGUN, { gun: false, yil: false });
+// Bugün bu ilçede nöbetçi yoksa ilin diğer nöbetçilerini göster
+const ilListe = liste.length ? [] : ilNobetcileri(il.slug);
+const rehber = ilceRehberi(il.slug, ilce.slug).filter((r) => !liste.some((k) => k.ad === r.ad));
+const digerIlceler = il.ilceler.filter((i) => i.slug !== ilce.slug);
+const sss = [
+  {
+    s: `${de(ad)} bugün nöbetçi eczane hangisi?`,
+    c: liste.length
+      ? `${gunAy} günü ${de(ad)} nöbetçi eczane${liste.length > 1 ? 'ler' : ''}: ${liste.map((k) => `${k.ad}${k.adres ? ` (${k.adres})` : ''}${k.tel ? `, tel. ${k.tel}` : ''}`).join('; ')}.`
+      : `${gunAy} için ${de(ad)} yayımlanmış nöbetçi eczane görünmüyor. Küçük ilçelerde nöbet komşu ilçeyle ortak tutulabilir; ${il.ad} genelindeki nöbetçi eczaneler bu sayfada listelenir.`,
+  },
+  {
+    s: `${ad} nöbetçi eczane saat kaçta açılır?`,
+    c: `Nöbet genellikle akşam mesai bitiminde başlar ve ertesi sabah 08:30–09:00'a kadar sürer. ${liste.find((k) => k.not)?.not ? `Bugünkü listede şu not var: "${liste.find((k) => k.not).not}".` : ''} Gitmeden önce eczaneyi arayın.`,
+  },
+  {
+    s: `${ad} nöbetçi eczane listesi nereden alınıyor?`,
+    c: `${oda?.ad ?? 'İl eczacı odası'} tarafından yayımlanan resmi nöbet listesinden saatte bir otomatik alınır. Son güncelleme ${saatYazi(GUNCELLEME)}.`,
+  },
+];
+const ld = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: sss.map((x) => ({ '@type': 'Question', name: x.s, acceptedAnswer: { '@type': 'Answer', text: x.c } })) };
+---
+<Duzen
+  baslik={`${ad} Nöbetçi Eczane ${gunAy} – Bugün Açık Eczaneler (${il.ad})`}
+  aciklama={liste.length
+    ? `${gunAy} ${ad} nöbetçi eczane: ${liste.slice(0, 3).map((k) => k.ad).join(', ')}${liste.length > 3 ? ' ve diğerleri' : ''}. Adres, telefon ve yol tarifi; saatte bir güncellenir.`
+    : `${ad} (${il.ad}) nöbetçi eczaneler: bugünkü liste, adres, telefon ve yol tarifi. ${oda?.ad ?? 'Eczacı odası'} listesinden saatte bir güncellenir.`}
+  kirinti={[{ ad: il.ad, url: `/${il.slug}/` }, { ad, url: `/${il.slug}/${ilce.slug}/` }]}
+  ld={[ld]}
+>
+  <Fragment slot="kahraman">
+    <div class="cipler">
+      <span class="cip">📅 {tarihYazi(BUGUN, { yil: false })}</span>
+      <span class="cip">🔄 {saatYazi(GUNCELLEME)} güncellendi</span>
+      <span class="cip" data-durum-cip></span>
+    </div>
+    <h1>{ad} nöbetçi eczane</h1>
+    <p class="giris">
+      {liste.length
+        ? <>Bugün {de(ad)} <b>{liste.length}</b> eczane nöbetçi: {liste.slice(0, 3).map((k) => k.ad).join(', ')}{liste.length > 3 ? ' ve diğerleri' : ''}.</>
+        : <>Bugün {de(ad)} yayımlanmış nöbetçi eczane görünmüyor; {il.ad} genelindeki nöbetçiler aşağıda.</>}
+    </p>
+    <div class="eylem"><Konum metin="Bana en yakın olanı göster" /></div>
+    <p class="konum-mesaj" id="konum-mesaj"></p>
+  </Fragment>
+
+  <div id="yakin"></div>
+
+  <h2>{liste.length ? `Bugün ${ad} nöbetçi eczaneleri` : `Bugün ${il.ad} nöbetçi eczaneleri`}</h2>
+  {liste.length > 0 ? <EczaneListesi liste={liste} /> : <EczaneListesi liste={ilListe} grupla />}
+
+  <section class="sss">
+    <h2>Sık sorulan sorular</h2>
+    {sss.map((x) => (<><h3>{x.s}</h3><p>{x.c}</p></>))}
+  </section>
+
+  {rehber.length > 0 && (
+    <>
+      <h2>{ad} bölgesindeki diğer eczaneler</h2>
+      <ul class="izgara uc">
+        {rehber.slice(0, 40).map((r) => (
+          <li><a href={r.tel ? `tel:${r.tel}` : `/${il.slug}/${ilce.slug}/`}><span>{r.ad}<br /><small>Son nöbet: {tarihYazi(r.son, { yil: false })}</small></span></a></li>
+        ))}
+      </ul>
+    </>
+  )}
+
+  {digerIlceler.length > 0 && (
+    <>
+      <h2>{il.ad} ilçelerinde nöbetçi eczaneler</h2>
+      <ul class="izgara kucuk">
+        {digerIlceler.map((i) => <li><a href={`/${il.slug}/${i.slug}/`}>{ilceGorunen(il.ad, i.ad)}</a></li>)}
+      </ul>
+    </>
+  )}
+  <p class="not">
+    Kaynak: {oda ? <a href={oda.site} rel="nofollow noopener" target="_blank">{oda.ad}</a> : 'il eczacı odası'}. Nöbet değişiklikleri olabilir; gitmeden önce eczaneyi arayın. Acil durumlarda 112'yi arayın.
+  </p>
+</Duzen>

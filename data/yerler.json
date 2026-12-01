@@ -15,7 +15,8 @@
    "seyhan": "Seyhan",
    "tufanbeyli": "Tufanbeyli",
    "yumurtalik": "Yumurtalık",
-   "yuregir": "Yüreğir"
+   "yuregir": "Yüreğir",
+   "imamoglu": "İmamoğlu"
   }
  },
  "adiyaman": {
@@ -124,7 +125,9 @@
    "germencik": "Germencik",
    "incirliova": "İncirliova",
    "karpuzlu": "Karpuzlu",
-   "merkez": "Merkez"
+   "merkez": "Merkez",
+   "cine": "Çine",
+   "soke": "Söke"
   }
  },
  "balikesir": {
@@ -443,7 +446,8 @@
   "ad": "Hakkari",
   "ilceler": {
    "semdinli": "Şemdinli",
-   "yuksekova": "Yüksekova"
+   "yuksekova": "Yüksekova",
+   "cukurca": "Çukurca"
   }
  },
  "hatay": {
@@ -523,7 +527,16 @@
  "kahramanmaras": {
   "ad": "Kahramanmaraş",
   "ilceler": {
-   "pazarcik": "Pazarcık"
+   "pazarcik": "Pazarcık",
+   "afsin": "Afşin",
+   "andirin": "Andırın",
+   "caglayancerit": "Çağlayancerit",
+   "ekinozu": "Ekinözü",
+   "elbistan": "Elbistan",
+   "goksun": "Göksun",
+   "merkez": "Merkez",
+   "nurhak": "Nurhak",
+   "turkoglu": "Türkoğlu"
   }
  },
  "karabuk": {
@@ -544,7 +557,8 @@
    "merkez": "Merkez",
    "sarikamis": "Sarıkamış",
    "selim": "Selim",
-   "susuz": "Susuz"
+   "susuz": "Susuz",
+   "arpacay": "Arpaçay"
   }
  },
  "kastamonu": {
@@ -626,7 +640,8 @@
    "gediz": "Gediz",
    "merkez": "Merkez",
    "simav": "Simav",
-   "tavsanli": "Tavşanlı"
+   "tavsanli": "Tavşanlı",
+   "dumlupinar": "Dumlupınar"
   }
  },
  "malatya": {
@@ -658,7 +673,8 @@
    "turgutlu": "Turgutlu",
    "akbank-ustu": "Akbank Üstü",
    "besyol-mevki": "Beşyol Mevki",
-   "eski-manav-pazari": "Eski Manav Pazarı"
+   "eski-manav-pazari": "Eski Manav Pazarı",
+   "tokat-ustu-mevkii": "Tokat Üstü Mevkii"
   }
  },
  "mardin": {
@@ -808,7 +824,8 @@
    "salipazari": "Salıpazarı",
    "tekkekoy": "Tekkeköy",
    "terme": "Terme",
-   "vezirkopru": "Vezirköprü"
+   "vezirkopru": "Vezirköprü",
+   "atakum-sayfiye": "Atakum Sayfiye"
   }
  },
  "siirt": {
@@ -949,7 +966,9 @@
    "gokcebey": "Gökçebey",
    "kilimli": "Kilimli",
    "kozlu": "Kozlu",
-   "merkez": "Merkez"
+   "merkez": "Merkez",
+   "catalagzi": "Çatalağzı",
+   "incivez": "İncivez"
   }
  }
 }

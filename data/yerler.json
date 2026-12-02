@@ -169,7 +169,8 @@
    "gercus": "Gercüş",
    "merkez": "Merkez",
    "besiri": "Beşiri",
-   "kozluk": "Kozluk"
+   "kozluk": "Kozluk",
+   "sason": "Sason"
   }
  },
  "bayburt": {
@@ -538,7 +539,8 @@
    "goksun": "Göksun",
    "merkez": "Merkez",
    "nurhak": "Nurhak",
-   "turkoglu": "Türkoğlu"
+   "turkoglu": "Türkoğlu",
+   "dulkadiroglu": "Dulkadiroğlu"
   }
  },
  "karabuk": {
@@ -651,7 +653,8 @@
   "ilceler": {
    "battalgazi": "Battalgazi",
    "eski-malatya": "Eski Malatya",
-   "merkez": "Merkez"
+   "merkez": "Merkez",
+   "yesilyurt": "Yeşilyurt"
   }
  },
  "manisa": {

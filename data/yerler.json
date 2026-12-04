@@ -68,7 +68,9 @@
    "eskil": "Eskil",
    "merkez": "Merkez",
    "ortakoy": "Ortaköy",
-   "sultanhani": "Sultanhanı"
+   "sultanhani": "Sultanhanı",
+   "gulagac": "Gülağaç",
+   "guzelyurt": "Güzelyurt"
   }
  },
  "antalya": {
@@ -128,7 +130,8 @@
    "merkez": "Merkez",
    "cine": "Çine",
    "soke": "Söke",
-   "nazilli": "Nazilli"
+   "nazilli": "Nazilli",
+   "kusadasi": "Kuşadası"
   }
  },
  "balikesir": {
@@ -471,7 +474,8 @@
    "payas": "Payas",
    "reyhanli": "Reyhanlı",
    "samandag": "Samandağ",
-   "yayladagi": "Yayladağı"
+   "yayladagi": "Yayladağı",
+   "altinozu": "Altınözü"
   }
  },
  "igdir": {

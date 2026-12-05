@@ -8,7 +8,7 @@
    "site": "https://www.izmireczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "GET https://www.izmireczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "4": {
@@ -19,9 +19,9 @@
    "site": "https://www.adanaeo.org.tr",
    "basarili": true,
    "sayi": 33,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "6": {
    "ad": "Samsun Eczacı Odası",
@@ -32,9 +32,9 @@
    "site": "https://www.samsuneczaciodasi.org.tr",
    "basarili": true,
    "sayi": 26,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "7": {
    "ad": "Bursa Eczacı Odası",
@@ -43,10 +43,10 @@
    ],
    "site": "https://www.beo.org.tr",
    "basarili": true,
-   "sayi": 32,
-   "zaman": "2026-12-04T22:53",
+   "sayi": 28,
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "9": {
    "ad": "Eskişehir Eczacı Odası",
@@ -57,9 +57,9 @@
    "site": "https://eskisehireo.org.tr",
    "basarili": true,
    "sayi": 20,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "10": {
    "ad": "Antalya Eczacı Odası",
@@ -69,9 +69,9 @@
    "site": "https://www.antalyaeo.org.tr",
    "basarili": true,
    "sayi": 39,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "11": {
    "ad": "Diyarbakır Eczacı Odası",
@@ -81,9 +81,9 @@
    "site": "https://diyarbakireo.org.tr",
    "basarili": true,
    "sayi": 23,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "12": {
    "ad": "Kayseri Eczacı Odası",
@@ -92,10 +92,10 @@
    ],
    "site": "https://www.kayserieo.org.tr",
    "basarili": true,
-   "sayi": 14,
-   "zaman": "2026-12-04T22:53",
+   "sayi": 5,
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "13": {
    "ad": "Erzurum Eczacı Odası",
@@ -108,10 +108,10 @@
    ],
    "site": "https://www.erzurumeo.org.tr",
    "basarili": true,
-   "sayi": 35,
-   "zaman": "2026-12-04T22:53",
+   "sayi": 34,
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "14": {
    "ad": "Kahramanmaraş Eczacı Odası",
@@ -120,10 +120,10 @@
    ],
    "site": "https://www.kahramanmaraseo.org.tr",
    "basarili": true,
-   "sayi": 1,
-   "zaman": "2026-12-04T22:53",
+   "sayi": 17,
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "15": {
    "ad": "Isparta Eczacı Odası",
@@ -133,9 +133,9 @@
    "site": "https://www.ispartaeo.org.tr",
    "basarili": true,
    "sayi": 9,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "16": {
    "ad": "Denizli Eczacı Odası",
@@ -145,9 +145,9 @@
    "site": "https://denizlieczaciodasi.org.tr",
    "basarili": true,
    "sayi": 23,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "17": {
    "ad": "Zonguldak Eczacı Odası",
@@ -158,9 +158,9 @@
    "site": "https://www.zeo.org.tr",
    "basarili": true,
    "sayi": 17,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "18": {
    "ad": "Trabzon Eczacı Odası",
@@ -172,9 +172,9 @@
    "site": "https://www.trabzoneczaciodasi.org.tr",
    "basarili": true,
    "sayi": 35,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "19": {
    "ad": "Tekirdağ Eczacı Odası",
@@ -183,10 +183,10 @@
    ],
    "site": "https://www.teo.org.tr",
    "basarili": true,
-   "sayi": 22,
-   "zaman": "2026-12-04T22:53",
+   "sayi": 17,
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "20": {
    "ad": "Sakarya Eczacı Odası",
@@ -197,9 +197,9 @@
    "site": "https://www.seo.org.tr",
    "basarili": true,
    "sayi": 25,
-   "zaman": "2026-12-04T22:53",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "21": {
    "ad": "Aydın Eczacı Odası",
@@ -209,9 +209,9 @@
    "site": "https://www.aydineczaciodasi.org.tr",
    "basarili": true,
    "sayi": 32,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "22": {
    "ad": "Malatya Eczacı Odası",
@@ -221,9 +221,9 @@
    "site": "https://www.malatyaeczaciodasi.org.tr",
    "basarili": true,
    "sayi": 5,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:39",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "23": {
    "ad": "Elazığ Eczacı Odası",
@@ -235,9 +235,9 @@
    "site": "https://www.elazigeczaciodasi.org.tr",
    "basarili": true,
    "sayi": 16,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "25": {
    "ad": "Mersin Eczacı Odası",
@@ -246,10 +246,10 @@
    ],
    "site": "https://www.mersineczaciodasi.org.tr",
    "basarili": true,
-   "sayi": 24,
-   "zaman": "2026-12-04T22:54",
+   "sayi": 17,
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "26": {
    "ad": "Kastamonu Eczacı Odası",
@@ -261,9 +261,9 @@
    "site": "https://kastamonueo.org.tr",
    "basarili": true,
    "sayi": 41,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "28": {
    "ad": "Hatay Eczacı Odası",
@@ -271,11 +271,10 @@
     "Hatay"
    ],
    "site": "https://www.hatayeo.org.tr",
-   "basarili": true,
-   "sayi": 25,
-   "zaman": "2026-12-04T22:54",
-   "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T05:40",
+   "hata": ""
   },
   "29": {
    "ad": "Manisa Eczacı Odası",
@@ -285,9 +284,9 @@
    "site": "https://www.manisaeczaciodasi.org.tr",
    "basarili": true,
    "sayi": 22,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "30": {
    "ad": "Balıkesir Eczacı Odası",
@@ -296,10 +295,10 @@
    ],
    "site": "https://www.balikesireczaciodasi.org.tr",
    "basarili": true,
-   "sayi": 27,
-   "zaman": "2026-12-04T22:54",
+   "sayi": 26,
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "31": {
    "ad": "Kocaeli Eczacı Odası",
@@ -308,10 +307,10 @@
    ],
    "site": "https://www.kocaelieo.org.tr",
    "basarili": true,
-   "sayi": 24,
-   "zaman": "2026-12-04T22:54",
+   "sayi": 21,
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "32": {
    "ad": "Muğla Eczacı Odası",
@@ -321,9 +320,9 @@
    "site": "https://www.muglaeczaciodasi.org.tr",
    "basarili": true,
    "sayi": 34,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "33": {
    "ad": "Afyonkarahisar Eczacı Odası",
@@ -333,9 +332,9 @@
    "site": "https://www.afyoneczaciodasi.org.tr",
    "basarili": true,
    "sayi": 15,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "34": {
    "ad": "Aksaray Eczacı Odası",
@@ -346,9 +345,9 @@
    "site": "https://www.aksarayeo.org.tr",
    "basarili": true,
    "sayi": 12,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "35": {
    "ad": "Kütahya Eczacı Odası",
@@ -357,10 +356,10 @@
    ],
    "site": "https://www.kutahyaeo.org.tr",
    "basarili": true,
-   "sayi": 9,
-   "zaman": "2026-12-04T22:54",
+   "sayi": 8,
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "36": {
    "ad": "Çanakkale Eczacı Odası",
@@ -370,9 +369,9 @@
    "site": "https://www.canakkaleeo.org.tr",
    "basarili": true,
    "sayi": 17,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "37": {
    "ad": "Sivas Eczacı Odası",
@@ -381,10 +380,10 @@
    ],
    "site": "https://sivaseo.org.tr",
    "basarili": true,
-   "sayi": 16,
-   "zaman": "2026-12-04T22:54",
+   "sayi": 14,
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "38": {
    "ad": "Van Eczacı Odası",
@@ -396,9 +395,9 @@
    "site": "https://www.vaneczaciodasi.org.tr",
    "basarili": true,
    "sayi": 28,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "39": {
    "ad": "Edirne Eczacı Odası",
@@ -407,10 +406,10 @@
    ],
    "site": "https://www.edirneeo.org.tr",
    "basarili": true,
-   "sayi": 11,
-   "zaman": "2026-12-04T22:54",
+   "sayi": 10,
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "40": {
    "ad": "Kırklareli Eczacı Odası",
@@ -419,10 +418,10 @@
    ],
    "site": "https://kirklarelieo.org.tr",
    "basarili": true,
-   "sayi": 12,
-   "zaman": "2026-12-04T22:54",
+   "sayi": 10,
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "43": {
    "ad": "Mardin Eczacı Odası",
@@ -432,9 +431,9 @@
    "site": "https://www.mardineczaciodasi.org.tr",
    "basarili": true,
    "sayi": 11,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "44": {
    "ad": "Batman Eczacı Odası",
@@ -445,9 +444,9 @@
    "site": "https://batmaneczaciodasi.org.tr",
    "basarili": true,
    "sayi": 14,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "45": {
    "ad": "Çorum Eczacı Odası",
@@ -457,9 +456,9 @@
    "site": "https://www.corumeo.org.tr",
    "basarili": true,
    "sayi": 16,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "48": {
    "ad": "Osmaniye Eczacı Odası",
@@ -469,9 +468,9 @@
    "site": "https://www.osmaniyeeczaciodasi.org.tr",
    "basarili": true,
    "sayi": 7,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "49": {
    "ad": "Yozgat Eczacı Odası",
@@ -481,9 +480,9 @@
    "site": "https://www.yozgateo.org.tr",
    "basarili": true,
    "sayi": 14,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "51": {
    "ad": "Adıyaman Eczacı Odası",
@@ -493,9 +492,9 @@
    "site": "https://www.adiyamaneo.org.tr",
    "basarili": true,
    "sayi": 9,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "52": {
    "ad": "Nevşehir Eczacı Odası",
@@ -504,10 +503,10 @@
    ],
    "site": "https://www.nevsehireo.org.tr",
    "basarili": true,
-   "sayi": 9,
-   "zaman": "2026-12-04T22:54",
+   "sayi": 8,
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "53": {
    "ad": "Niğde Eczacı Odası",
@@ -516,10 +515,10 @@
    ],
    "site": "https://neo.org.tr",
    "basarili": true,
-   "sayi": 7,
-   "zaman": "2026-12-04T22:54",
+   "sayi": 6,
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "54": {
    "ad": "Burdur Eczacı Odası",
@@ -529,9 +528,9 @@
    "site": "https://www.burdureo.org.tr",
    "basarili": true,
    "sayi": 6,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "55": {
    "ad": "Ağrı Eczacı Odası",
@@ -541,9 +540,9 @@
    "site": "https://agrieo.org.tr",
    "basarili": true,
    "sayi": 9,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "56": {
    "ad": "Erzincan Eczacı Odası",
@@ -552,10 +551,10 @@
    ],
    "site": "https://erzincaneo.org.tr",
    "basarili": true,
-   "sayi": 7,
-   "zaman": "2026-12-04T22:54",
+   "sayi": 6,
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "57": {
    "ad": "Düzce Eczacı Odası",
@@ -565,9 +564,9 @@
    "site": "https://duzceeo.org",
    "basarili": true,
    "sayi": 10,
-   "zaman": "2026-12-04T22:54",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "58": {
    "ad": "Şırnak Eczacı Odası",
@@ -577,9 +576,9 @@
    "site": "https://sirnakeo.org.tr",
    "basarili": true,
    "sayi": 6,
-   "zaman": "2026-12-04T22:55",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   },
   "59": {
    "ad": "Siirt Eczacı Odası",
@@ -589,10 +588,10 @@
    "site": "https://siirteo.org.tr",
    "basarili": true,
    "sayi": 7,
-   "zaman": "2026-12-04T22:55",
+   "zaman": "2026-12-05T05:40",
    "hata": "",
-   "sonBasari": "2026-12-04T22:55"
+   "sonBasari": "2026-12-05T05:40"
   }
  },
- "guncelleme": "2026-12-04T22:55"
+ "guncelleme": "2026-12-05T05:40"
 }

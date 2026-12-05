@@ -8,7 +8,7 @@
    "site": "https://www.izmireczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-05T05:39",
+   "zaman": "2026-12-05T15:35",
    "hata": "GET https://www.izmireczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "4": {
@@ -17,11 +17,10 @@
     "Adana"
    ],
    "site": "https://www.adanaeo.org.tr",
-   "basarili": true,
-   "sayi": 33,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.adanaeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "6": {
    "ad": "Samsun Eczacı Odası",
@@ -31,10 +30,10 @@
    ],
    "site": "https://www.samsuneczaciodasi.org.tr",
    "basarili": true,
-   "sayi": 26,
-   "zaman": "2026-12-05T05:39",
+   "sayi": 28,
+   "zaman": "2026-12-05T15:35",
    "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "sonBasari": "2026-12-05T15:36"
   },
   "7": {
    "ad": "Bursa Eczacı Odası",
@@ -42,11 +41,10 @@
     "Bursa"
    ],
    "site": "https://www.beo.org.tr",
-   "basarili": true,
-   "sayi": 28,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.beo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "9": {
    "ad": "Eskişehir Eczacı Odası",
@@ -55,11 +53,10 @@
     "Bilecik"
    ],
    "site": "https://eskisehireo.org.tr",
-   "basarili": true,
-   "sayi": 20,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://eskisehireo.org.tr/eskisehir-nobetci-eczaneler -> HTTP 403 | GET https://eskisehireo.org.tr/bilecik-nobetci-eczaneler -> HTTP 403"
   },
   "10": {
    "ad": "Antalya Eczacı Odası",
@@ -69,9 +66,9 @@
    "site": "https://www.antalyaeo.org.tr",
    "basarili": true,
    "sayi": 39,
-   "zaman": "2026-12-05T05:39",
+   "zaman": "2026-12-05T15:35",
    "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "sonBasari": "2026-12-05T15:36"
   },
   "11": {
    "ad": "Diyarbakır Eczacı Odası",
@@ -79,11 +76,10 @@
     "Diyarbakır"
    ],
    "site": "https://diyarbakireo.org.tr",
-   "basarili": true,
-   "sayi": 23,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://diyarbakireo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "12": {
    "ad": "Kayseri Eczacı Odası",
@@ -91,11 +87,10 @@
     "Kayseri"
    ],
    "site": "https://www.kayserieo.org.tr",
-   "basarili": true,
-   "sayi": 5,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.kayserieo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "13": {
    "ad": "Erzurum Eczacı Odası",
@@ -107,11 +102,10 @@
     "Kars"
    ],
    "site": "https://www.erzurumeo.org.tr",
-   "basarili": true,
-   "sayi": 34,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.erzurumeo.org.tr/nobetci-eczaneler/25 -> HTTP 403 | GET https://www.erzurumeo.org.tr/nobetci-eczaneler/75 -> HTTP 403 | GET https://www.erzurumeo.org.tr/nobetci-eczaneler/69 -> HTTP 403 | GET https://www.erzurumeo.org.tr/nobetci-eczaneler/76 -> HTTP 403 | GET https://www.erzurumeo.or"
   },
   "14": {
    "ad": "Kahramanmaraş Eczacı Odası",
@@ -119,11 +113,10 @@
     "Kahramanmaraş"
    ],
    "site": "https://www.kahramanmaraseo.org.tr",
-   "basarili": true,
-   "sayi": 17,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.kahramanmaraseo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "15": {
    "ad": "Isparta Eczacı Odası",
@@ -131,11 +124,10 @@
     "Isparta"
    ],
    "site": "https://www.ispartaeo.org.tr",
-   "basarili": true,
-   "sayi": 9,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.ispartaeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "16": {
    "ad": "Denizli Eczacı Odası",
@@ -143,11 +135,10 @@
     "Denizli"
    ],
    "site": "https://denizlieczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 23,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://denizlieczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "17": {
    "ad": "Zonguldak Eczacı Odası",
@@ -156,11 +147,10 @@
     "Bartın"
    ],
    "site": "https://www.zeo.org.tr",
-   "basarili": true,
-   "sayi": 17,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.zeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "18": {
    "ad": "Trabzon Eczacı Odası",
@@ -170,11 +160,10 @@
     "Gümüşhane"
    ],
    "site": "https://www.trabzoneczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 35,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.trabzoneczaciodasi.org.tr/nobetci-eczaneler/61 -> HTTP 403 | GET https://www.trabzoneczaciodasi.org.tr/nobetci-eczaneler/8 -> HTTP 403 | GET https://www.trabzoneczaciodasi.org.tr/nobetci-eczaneler/29 -> HTTP 403"
   },
   "19": {
    "ad": "Tekirdağ Eczacı Odası",
@@ -182,11 +171,10 @@
     "Tekirdağ"
    ],
    "site": "https://www.teo.org.tr",
-   "basarili": true,
-   "sayi": 17,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.teo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "20": {
    "ad": "Sakarya Eczacı Odası",
@@ -195,11 +183,10 @@
     "Bolu"
    ],
    "site": "https://www.seo.org.tr",
-   "basarili": true,
-   "sayi": 25,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.seo.org.tr/nobetci-eczaneler/54 -> HTTP 403 | GET https://www.seo.org.tr/nobetci-eczaneler/14 -> HTTP 403"
   },
   "21": {
    "ad": "Aydın Eczacı Odası",
@@ -207,11 +194,10 @@
     "Aydın"
    ],
    "site": "https://www.aydineczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 32,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.aydineczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "22": {
    "ad": "Malatya Eczacı Odası",
@@ -219,11 +205,10 @@
     "Malatya"
    ],
    "site": "https://www.malatyaeczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 5,
-   "zaman": "2026-12-05T05:39",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "23": {
    "ad": "Elazığ Eczacı Odası",
@@ -233,11 +218,10 @@
     "Tunceli"
    ],
    "site": "https://www.elazigeczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 16,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/elazig -> HTTP 403 | GET https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/bingol -> HTTP 403 | GET https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/tunceli -> HTTP 403"
   },
   "25": {
    "ad": "Mersin Eczacı Odası",
@@ -245,11 +229,10 @@
     "Mersin"
    ],
    "site": "https://www.mersineczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 17,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://www.mersineczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "26": {
    "ad": "Kastamonu Eczacı Odası",
@@ -259,11 +242,10 @@
     "Karabük"
    ],
    "site": "https://kastamonueo.org.tr",
-   "basarili": true,
-   "sayi": 41,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:35",
+   "hata": "GET https://kastamonueo.org.tr/nobetci-eczaneler/37 -> HTTP 403 | GET https://kastamonueo.org.tr/nobetci-eczaneler/18 -> HTTP 403 | GET https://kastamonueo.org.tr/nobetci-eczaneler/78 -> HTTP 403"
   },
   "28": {
    "ad": "Hatay Eczacı Odası",
@@ -273,8 +255,8 @@
    "site": "https://www.hatayeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-05T05:40",
-   "hata": ""
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.hatayeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "29": {
    "ad": "Manisa Eczacı Odası",
@@ -282,11 +264,10 @@
     "Manisa"
    ],
    "site": "https://www.manisaeczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 22,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.manisaeczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "30": {
    "ad": "Balıkesir Eczacı Odası",
@@ -294,11 +275,10 @@
     "Balıkesir"
    ],
    "site": "https://www.balikesireczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 26,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.balikesireczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "31": {
    "ad": "Kocaeli Eczacı Odası",
@@ -306,11 +286,10 @@
     "Kocaeli"
    ],
    "site": "https://www.kocaelieo.org.tr",
-   "basarili": true,
-   "sayi": 21,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.kocaelieo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "32": {
    "ad": "Muğla Eczacı Odası",
@@ -318,11 +297,10 @@
     "Muğla"
    ],
    "site": "https://www.muglaeczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 34,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.muglaeczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "33": {
    "ad": "Afyonkarahisar Eczacı Odası",
@@ -330,11 +308,10 @@
     "Afyonkarahisar"
    ],
    "site": "https://www.afyoneczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 15,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.afyoneczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "34": {
    "ad": "Aksaray Eczacı Odası",
@@ -343,11 +320,10 @@
     "Kırşehir"
    ],
    "site": "https://www.aksarayeo.org.tr",
-   "basarili": true,
-   "sayi": 12,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.aksarayeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "35": {
    "ad": "Kütahya Eczacı Odası",
@@ -355,11 +331,10 @@
     "Kütahya"
    ],
    "site": "https://www.kutahyaeo.org.tr",
-   "basarili": true,
-   "sayi": 8,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.kutahyaeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "36": {
    "ad": "Çanakkale Eczacı Odası",
@@ -367,11 +342,10 @@
     "Çanakkale"
    ],
    "site": "https://www.canakkaleeo.org.tr",
-   "basarili": true,
-   "sayi": 17,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.canakkaleeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "37": {
    "ad": "Sivas Eczacı Odası",
@@ -379,11 +353,10 @@
     "Sivas"
    ],
    "site": "https://sivaseo.org.tr",
-   "basarili": true,
-   "sayi": 14,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://sivaseo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "38": {
    "ad": "Van Eczacı Odası",
@@ -393,11 +366,10 @@
     "Hakkari"
    ],
    "site": "https://www.vaneczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 28,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.vaneczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "39": {
    "ad": "Edirne Eczacı Odası",
@@ -405,11 +377,10 @@
     "Edirne"
    ],
    "site": "https://www.edirneeo.org.tr",
-   "basarili": true,
-   "sayi": 10,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.edirneeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "40": {
    "ad": "Kırklareli Eczacı Odası",
@@ -417,11 +388,10 @@
     "Kırklareli"
    ],
    "site": "https://kirklarelieo.org.tr",
-   "basarili": true,
-   "sayi": 10,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://kirklarelieo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "43": {
    "ad": "Mardin Eczacı Odası",
@@ -429,11 +399,10 @@
     "Mardin"
    ],
    "site": "https://www.mardineczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 11,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.mardineczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "44": {
    "ad": "Batman Eczacı Odası",
@@ -442,11 +411,10 @@
     "Muş"
    ],
    "site": "https://batmaneczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 14,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://batmaneczaciodasi.org.tr/nobetci-eczaneler/72 -> HTTP 403 | GET https://batmaneczaciodasi.org.tr/nobetci-eczaneler/49 -> HTTP 403"
   },
   "45": {
    "ad": "Çorum Eczacı Odası",
@@ -454,11 +422,10 @@
     "Çorum"
    ],
    "site": "https://www.corumeo.org.tr",
-   "basarili": true,
-   "sayi": 16,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.corumeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "48": {
    "ad": "Osmaniye Eczacı Odası",
@@ -466,11 +433,10 @@
     "Osmaniye"
    ],
    "site": "https://www.osmaniyeeczaciodasi.org.tr",
-   "basarili": true,
-   "sayi": 7,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.osmaniyeeczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "49": {
    "ad": "Yozgat Eczacı Odası",
@@ -478,11 +444,10 @@
     "Yozgat"
    ],
    "site": "https://www.yozgateo.org.tr",
-   "basarili": true,
-   "sayi": 14,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.yozgateo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "51": {
    "ad": "Adıyaman Eczacı Odası",
@@ -490,11 +455,10 @@
     "Adıyaman"
    ],
    "site": "https://www.adiyamaneo.org.tr",
-   "basarili": true,
-   "sayi": 9,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.adiyamaneo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "52": {
    "ad": "Nevşehir Eczacı Odası",
@@ -502,11 +466,10 @@
     "Nevşehir"
    ],
    "site": "https://www.nevsehireo.org.tr",
-   "basarili": true,
-   "sayi": 8,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.nevsehireo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "53": {
    "ad": "Niğde Eczacı Odası",
@@ -515,10 +478,10 @@
    ],
    "site": "https://neo.org.tr",
    "basarili": true,
-   "sayi": 6,
-   "zaman": "2026-12-05T05:40",
+   "sayi": 7,
+   "zaman": "2026-12-05T15:36",
    "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "sonBasari": "2026-12-05T15:36"
   },
   "54": {
    "ad": "Burdur Eczacı Odası",
@@ -526,11 +489,10 @@
     "Burdur"
    ],
    "site": "https://www.burdureo.org.tr",
-   "basarili": true,
-   "sayi": 6,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://www.burdureo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "55": {
    "ad": "Ağrı Eczacı Odası",
@@ -538,11 +500,10 @@
     "Ağrı"
    ],
    "site": "https://agrieo.org.tr",
-   "basarili": true,
-   "sayi": 9,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://agrieo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "56": {
    "ad": "Erzincan Eczacı Odası",
@@ -550,11 +511,10 @@
     "Erzincan"
    ],
    "site": "https://erzincaneo.org.tr",
-   "basarili": true,
-   "sayi": 6,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://erzincaneo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "57": {
    "ad": "Düzce Eczacı Odası",
@@ -562,11 +522,10 @@
     "Düzce"
    ],
    "site": "https://duzceeo.org",
-   "basarili": true,
-   "sayi": 10,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://duzceeo.org/nobetci-eczaneler -> HTTP 403"
   },
   "58": {
    "ad": "Şırnak Eczacı Odası",
@@ -574,11 +533,10 @@
     "Şırnak"
    ],
    "site": "https://sirnakeo.org.tr",
-   "basarili": true,
-   "sayi": 6,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://sirnakeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "59": {
    "ad": "Siirt Eczacı Odası",
@@ -586,12 +544,11 @@
     "Siirt"
    ],
    "site": "https://siirteo.org.tr",
-   "basarili": true,
-   "sayi": 7,
-   "zaman": "2026-12-05T05:40",
-   "hata": "",
-   "sonBasari": "2026-12-05T05:40"
+   "basarili": false,
+   "sayi": 0,
+   "zaman": "2026-12-05T15:36",
+   "hata": "GET https://siirteo.org.tr/nobetci-eczaneler -> HTTP 403"
   }
  },
- "guncelleme": "2026-12-05T05:40"
+ "guncelleme": "2026-12-05T15:36"
 }

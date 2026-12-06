@@ -56976,5 +56976,159 @@
   "tel": "05456160555",
   "enlem": null,
   "boylam": null
+ },
+ "kirklareli-babaeski-sila-eczanesi": {
+  "ad": "Sıla Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Babaeski",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "Gazi Kemal Mah. Gazi Mustafa Kemal Bulvarı No:91/A-B Babaeski",
+  "tarif": "",
+  "tel": "02885128373",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-luleburgaz-ecem-eczanesi": {
+  "ad": "Ecem Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Lüleburgaz",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "8 Kasım Mah. Nazif Balkan Cad. No:34/A Lüleburgaz",
+  "tarif": "",
+  "tel": "02884156080",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-luleburgaz-gizem-eczanesi": {
+  "ad": "Gizem Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Lüleburgaz",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "Yeni Mah. Fatih Cad. 3. Ara Sok. 14/A Lüleburgaz",
+  "tarif": "",
+  "tel": "02884174466",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-balikli-eczanesi": {
+  "ad": "Balıklı Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "Beylik Mh. Salih Bilinmez Cd. No:89/A",
+  "tarif": "",
+  "tel": "02886151555",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-basak-eczanesi": {
+  "ad": "Basak Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "Hamdı Bey Mahallesı Cumhurıyet Meydanı No:11/B",
+  "tarif": "",
+  "tel": "02886816589",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-baskin-eczanesi": {
+  "ad": "Baskın Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "Cumhuriyet Mh. 185. Sk. No:8 200 Konutlar Mustafa Dalcalı İlköğretim Okulu Karşısı",
+  "tarif": "",
+  "tel": "02882129145",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-buyuk-mandira-eczanesi": {
+  "ad": "Büyük Mandıra Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "Büyük Mandıra Kasabası Hatıp Mah.atatürk Cad.no:111",
+  "tarif": "",
+  "tel": "02885334210",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-can-eczanesi": {
+  "ad": "Can Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "Yeni Mah.atatürk Cd. No:20/C Büyükkarıştıran",
+  "tarif": "",
+  "tel": "02884361439",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-duygu-eczanesi": {
+  "ad": "Duygu Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "Karacaıbrahım Mah. Kısla Cad. Mecıdıye Sok. No:24/A-B 2 Nolu Asm Karşısı",
+  "tarif": "",
+  "tel": "02882121166",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-eski-eczanesi": {
+  "ad": "Eski Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "Devlet Mahallesi Atatürk Cad. 104/A",
+  "tarif": "",
+  "tel": "02883101022",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-nergiz-eczanesi": {
+  "ad": "Nergız Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-06",
+  "gunler": [
+   "2026-12-06"
+  ],
+  "adres": "Seker Mah. Kenan Evren Cad. No:11-A Alpullu",
+  "tarif": "",
+  "tel": "02885231207",
+  "enlem": null,
+  "boylam": null
  }
 }

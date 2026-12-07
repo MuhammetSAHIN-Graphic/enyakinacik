@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-06T23:57",
+ "guncelleme": "2026-12-07T05:54",
  "kayitlar": [
   {
    "il": "Adana",
@@ -7411,20 +7411,6 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Duygu Eczanesi",
-   "adres": "Karacaıbrahım Mah. Kısla Cad. Mecıdıye Sok. No:24/A-B 2 Nolu Asm Karşısı",
-   "tarif": "",
-   "tel": "02882121166",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-duygu-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Eski Eczanesi",
    "adres": "Devlet Mahallesi Atatürk Cad. 104/A",
    "tarif": "",
@@ -9380,20 +9366,6 @@
    "not": "",
    "oda": 53,
    "id": "nigde-ciftlik-acar-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Ulusoy Eczanesi",
-   "adres": "Yukarı Kayabaşı Mah. Adliye Cad. Belediye Binası Altı No: 1/F",
-   "tarif": "",
-   "tel": "03882131824",
-   "enlem": 37.970113,
-   "boylam": 34.674695,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-ulusoy-eczanesi"
   },
   {
    "il": "Niğde",

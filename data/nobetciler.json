@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-07T17:12",
+ "guncelleme": "2026-12-08T06:47",
  "kayitlar": [
   {
    "il": "Adana",
@@ -7311,20 +7311,6 @@
   },
   {
    "il": "Kırklareli",
-   "ilce": "Lüleburgaz",
-   "semt": "",
-   "ad": "Su Eczanesi",
-   "adres": "Gençlık Mah. Selamı Sasmaz Cad. Narlı Sok. Fadıl Uz Sıt. A Blok No:25/1 Lüleburgaz",
-   "tarif": "",
-   "tel": "02884154029",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-luleburgaz-su-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
    "ad": "Alpullu Eczanesi",
@@ -7420,20 +7406,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-merkez-serap-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Şifa Eczanesi",
-   "adres": "İstasyon Mh. 1181. Sk. No:9/7-8 Meriç Kolejinin Arkası 7 Nolu Sağlık Ocağı Karşısı",
-   "tarif": "",
-   "tel": "02882142535",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-sifa-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -9397,20 +9369,6 @@
   },
   {
    "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Birincioğlu Eczanesi",
-   "adres": "İlhanlı Mah. Aydınlık Cad. No:3/B",
-   "tarif": "",
-   "tel": "03882210906",
-   "enlem": 37.967232,
-   "boylam": 34.693618,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-birincioglu-eczanesi"
-  },
-  {
-   "il": "Niğde",
    "ilce": "Ulukışla",
    "semt": "",
    "ad": "Bilge Eczanesi",
@@ -9828,20 +9786,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-meltem-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Çakırlar Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı No:263/B",
-   "tarif": "",
-   "tel": "03624577799",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-cakirlar-eczanesi"
   },
   {
    "il": "Samsun",

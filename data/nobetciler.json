@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-08T18:54",
+ "guncelleme": "2026-12-09T05:08",
  "kayitlar": [
   {
    "il": "Adana",
@@ -7299,20 +7299,6 @@
    "il": "Kırklareli",
    "ilce": "Lüleburgaz",
    "semt": "",
-   "ad": "Hayat Eczanesi",
-   "adres": "İstiklal Mah. Canan Sokak No:10/A Lüleburgaz",
-   "tarif": "",
-   "tel": "02884178499",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-luleburgaz-hayat-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Lüleburgaz",
-   "semt": "",
    "ad": "Nedim Eczanesi",
    "adres": "Özerler Mah.kemalkendı Cad.no:35/A Lüleburgaz",
    "tarif": "",
@@ -7406,20 +7392,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-merkez-deniz-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Meydan Eczanesi",
-   "adres": "Cumhurıyet Meydanı No:13 Yapı Kredi Bankası Karşısı",
-   "tarif": "",
-   "tel": "02882143334",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-meydan-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -9385,20 +9357,6 @@
    "il": "Niğde",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Ihlamur Eczanesi",
-   "adres": "İlhanlı Mah. 95. Sok. No:91/E",
-   "tarif": "",
-   "tel": "03885027172",
-   "enlem": 37.959804,
-   "boylam": 34.695303,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-ihlamur-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Sena Eczanesi",
    "adres": "Kumluca Mah. Şifa Sok. No:14/C",
    "tarif": "",
@@ -9828,20 +9786,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-derya-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Taflan Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı 8. Kısım No:67/A",
-   "tarif": "",
-   "tel": "03624670268",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-taflan-eczanesi"
   },
   {
    "il": "Samsun",

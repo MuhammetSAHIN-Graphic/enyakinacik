@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-10T08:58",
+ "guncelleme": "2026-12-11T02:31",
  "kayitlar": [
   {
    "il": "Adana",
@@ -7299,20 +7299,6 @@
    "il": "Kırklareli",
    "ilce": "Lüleburgaz",
    "semt": "",
-   "ad": "Efe Eczanesi",
-   "adres": "Yıldız Mah. Mehmet Salih Arı Cad. 19/D Lüleburgaz",
-   "tarif": "",
-   "tel": "02885020502",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-luleburgaz-efe-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Lüleburgaz",
-   "semt": "",
    "ad": "Şıpka Eczanesi",
    "adres": "Kocasınan Mah.kerevız Sok.no:14 Lüleburgaz",
    "tarif": "",
@@ -7322,20 +7308,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-luleburgaz-sipka-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Barıs Eczanesi",
-   "adres": "Karakas Mah.fevzı Çakmak Bulvarı.no:44 Ptt Yanı",
-   "tarif": "",
-   "tel": "02882147406",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-baris-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -9385,20 +9357,6 @@
    "il": "Niğde",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Aydoğanlar Eczanesi",
-   "adres": "Selçuk Mah. Kaner Sok. Tezevler Kat:1 No: 1",
-   "tarif": "",
-   "tel": "03882134343",
-   "enlem": 37.961632,
-   "boylam": 34.673814,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-aydoganlar-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Şeker Eczanesi",
    "adres": "Kumluca Mahallesi Şifa Caddesi No: 14 Bağımsız Bölüm No: 49",
    "tarif": "",
@@ -9828,20 +9786,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-eylul-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Çakırlar Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı No:263/B",
-   "tarif": "",
-   "tel": "03624577799",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-cakirlar-eczanesi"
   },
   {
    "il": "Samsun",

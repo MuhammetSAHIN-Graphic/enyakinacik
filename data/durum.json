@@ -8,7 +8,7 @@
    "site": "https://www.izmireczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.izmireczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "4": {
@@ -19,7 +19,7 @@
    "site": "https://www.adanaeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.adanaeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "6": {
@@ -30,10 +30,10 @@
    ],
    "site": "https://www.samsuneczaciodasi.org.tr",
    "basarili": true,
-   "sayi": 26,
-   "zaman": "2026-12-11T02:30",
+   "sayi": 27,
+   "zaman": "2026-12-11T15:19",
    "hata": "",
-   "sonBasari": "2026-12-11T02:31"
+   "sonBasari": "2026-12-11T15:20"
   },
   "7": {
    "ad": "Bursa Eczacı Odası",
@@ -43,7 +43,7 @@
    "site": "https://www.beo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.beo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "9": {
@@ -55,7 +55,7 @@
    "site": "https://eskisehireo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://eskisehireo.org.tr/eskisehir-nobetci-eczaneler -> HTTP 403 | GET https://eskisehireo.org.tr/bilecik-nobetci-eczaneler -> HTTP 403"
   },
   "10": {
@@ -64,10 +64,11 @@
     "Antalya"
    ],
    "site": "https://www.antalyaeo.org.tr",
-   "basarili": false,
-   "sayi": 0,
-   "zaman": "2026-12-11T02:30",
-   "hata": "GET https://www.antalyaeo.org.tr/tr/nobetci-eczaneler -> HTTP 522"
+   "basarili": true,
+   "sayi": 39,
+   "zaman": "2026-12-11T15:19",
+   "hata": "",
+   "sonBasari": "2026-12-11T15:20"
   },
   "11": {
    "ad": "Diyarbakır Eczacı Odası",
@@ -77,7 +78,7 @@
    "site": "https://diyarbakireo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://diyarbakireo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "12": {
@@ -88,7 +89,7 @@
    "site": "https://www.kayserieo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.kayserieo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "13": {
@@ -103,7 +104,7 @@
    "site": "https://www.erzurumeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.erzurumeo.org.tr/nobetci-eczaneler/25 -> HTTP 403 | GET https://www.erzurumeo.org.tr/nobetci-eczaneler/75 -> HTTP 403 | GET https://www.erzurumeo.org.tr/nobetci-eczaneler/69 -> HTTP 403 | GET https://www.erzurumeo.org.tr/nobetci-eczaneler/76 -> HTTP 403 | GET https://www.erzurumeo.or"
   },
   "14": {
@@ -114,7 +115,7 @@
    "site": "https://www.kahramanmaraseo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.kahramanmaraseo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "15": {
@@ -125,7 +126,7 @@
    "site": "https://www.ispartaeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.ispartaeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "16": {
@@ -136,7 +137,7 @@
    "site": "https://denizlieczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://denizlieczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "17": {
@@ -148,7 +149,7 @@
    "site": "https://www.zeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.zeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "18": {
@@ -161,7 +162,7 @@
    "site": "https://www.trabzoneczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.trabzoneczaciodasi.org.tr/nobetci-eczaneler/61 -> HTTP 403 | GET https://www.trabzoneczaciodasi.org.tr/nobetci-eczaneler/8 -> HTTP 403 | GET https://www.trabzoneczaciodasi.org.tr/nobetci-eczaneler/29 -> HTTP 403"
   },
   "19": {
@@ -172,7 +173,7 @@
    "site": "https://www.teo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.teo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "20": {
@@ -184,7 +185,7 @@
    "site": "https://www.seo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.seo.org.tr/nobetci-eczaneler/54 -> HTTP 403 | GET https://www.seo.org.tr/nobetci-eczaneler/14 -> HTTP 403"
   },
   "21": {
@@ -195,7 +196,7 @@
    "site": "https://www.aydineczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.aydineczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "22": {
@@ -206,7 +207,7 @@
    "site": "https://www.malatyaeczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.malatyaeczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "23": {
@@ -219,7 +220,7 @@
    "site": "https://www.elazigeczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:30",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/elazig -> HTTP 403 | GET https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/bingol -> HTTP 403 | GET https://www.elazigeczaciodasi.org.tr/nobetci-eczaneler/tunceli -> HTTP 403"
   },
   "25": {
@@ -230,7 +231,7 @@
    "site": "https://www.mersineczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.mersineczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "26": {
@@ -243,7 +244,7 @@
    "site": "https://kastamonueo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://kastamonueo.org.tr/nobetci-eczaneler/37 -> HTTP 403 | GET https://kastamonueo.org.tr/nobetci-eczaneler/18 -> HTTP 403 | GET https://kastamonueo.org.tr/nobetci-eczaneler/78 -> HTTP 403"
   },
   "28": {
@@ -254,7 +255,7 @@
    "site": "https://www.hatayeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:19",
    "hata": "GET https://www.hatayeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "29": {
@@ -265,7 +266,7 @@
    "site": "https://www.manisaeczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.manisaeczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "30": {
@@ -276,7 +277,7 @@
    "site": "https://www.balikesireczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.balikesireczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "31": {
@@ -287,7 +288,7 @@
    "site": "https://www.kocaelieo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.kocaelieo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "32": {
@@ -298,7 +299,7 @@
    "site": "https://www.muglaeczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.muglaeczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "33": {
@@ -309,7 +310,7 @@
    "site": "https://www.afyoneczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.afyoneczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "34": {
@@ -321,7 +322,7 @@
    "site": "https://www.aksarayeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.aksarayeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "35": {
@@ -332,7 +333,7 @@
    "site": "https://www.kutahyaeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.kutahyaeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "36": {
@@ -343,7 +344,7 @@
    "site": "https://www.canakkaleeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.canakkaleeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "37": {
@@ -354,7 +355,7 @@
    "site": "https://sivaseo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://sivaseo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "38": {
@@ -367,7 +368,7 @@
    "site": "https://www.vaneczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.vaneczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "39": {
@@ -378,7 +379,7 @@
    "site": "https://www.edirneeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.edirneeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "40": {
@@ -388,10 +389,10 @@
    ],
    "site": "https://kirklarelieo.org.tr",
    "basarili": true,
-   "sayi": 9,
-   "zaman": "2026-12-11T02:31",
+   "sayi": 11,
+   "zaman": "2026-12-11T15:20",
    "hata": "",
-   "sonBasari": "2026-12-11T02:31"
+   "sonBasari": "2026-12-11T15:20"
   },
   "43": {
    "ad": "Mardin Eczacı Odası",
@@ -401,7 +402,7 @@
    "site": "https://www.mardineczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.mardineczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "44": {
@@ -413,7 +414,7 @@
    "site": "https://batmaneczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://batmaneczaciodasi.org.tr/nobetci-eczaneler/72 -> HTTP 403 | GET https://batmaneczaciodasi.org.tr/nobetci-eczaneler/49 -> HTTP 403"
   },
   "45": {
@@ -424,7 +425,7 @@
    "site": "https://www.corumeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.corumeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "48": {
@@ -435,7 +436,7 @@
    "site": "https://www.osmaniyeeczaciodasi.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.osmaniyeeczaciodasi.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "49": {
@@ -446,7 +447,7 @@
    "site": "https://www.yozgateo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.yozgateo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "51": {
@@ -457,7 +458,7 @@
    "site": "https://www.adiyamaneo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.adiyamaneo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "52": {
@@ -468,7 +469,7 @@
    "site": "https://www.nevsehireo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.nevsehireo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "53": {
@@ -478,10 +479,10 @@
    ],
    "site": "https://neo.org.tr",
    "basarili": true,
-   "sayi": 6,
-   "zaman": "2026-12-11T02:31",
+   "sayi": 7,
+   "zaman": "2026-12-11T15:20",
    "hata": "",
-   "sonBasari": "2026-12-11T02:31"
+   "sonBasari": "2026-12-11T15:20"
   },
   "54": {
    "ad": "Burdur Eczacı Odası",
@@ -491,7 +492,7 @@
    "site": "https://www.burdureo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://www.burdureo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "55": {
@@ -502,7 +503,7 @@
    "site": "https://agrieo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://agrieo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "56": {
@@ -513,7 +514,7 @@
    "site": "https://erzincaneo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://erzincaneo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "57": {
@@ -524,7 +525,7 @@
    "site": "https://duzceeo.org",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://duzceeo.org/nobetci-eczaneler -> HTTP 403"
   },
   "58": {
@@ -535,7 +536,7 @@
    "site": "https://sirnakeo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://sirnakeo.org.tr/nobetci-eczaneler -> HTTP 403"
   },
   "59": {
@@ -546,9 +547,9 @@
    "site": "https://siirteo.org.tr",
    "basarili": false,
    "sayi": 0,
-   "zaman": "2026-12-11T02:31",
+   "zaman": "2026-12-11T15:20",
    "hata": "GET https://siirteo.org.tr/nobetci-eczaneler -> HTTP 403"
   }
  },
- "guncelleme": "2026-12-11T02:31"
+ "guncelleme": "2026-12-11T15:20"
 }

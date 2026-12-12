@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12T09:09",
+ "guncelleme": "2026-12-13T01:43",
  "kayitlar": [
   {
    "il": "Adana",
@@ -7325,20 +7325,6 @@
   },
   {
    "il": "Kırklareli",
-   "ilce": "Lüleburgaz",
-   "semt": "",
-   "ad": "Utku Eczanesi",
-   "adres": "Zafer Mah. Adak Sok. No:3 - A Lüleburgaz",
-   "tarif": "",
-   "tel": "02885022202",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-luleburgaz-utku-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
    "ad": "Balıklı Eczanesi",
@@ -7392,20 +7378,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-merkez-eski-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Esra Eczanesi",
-   "adres": "Karacaıbrahım Mah.saadet Sokak No:2-4 2 Asm Karşısı",
-   "tarif": "",
-   "tel": "02882122044",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-esra-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -9397,20 +9369,6 @@
   },
   {
    "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Sudenaz Eczanesi",
-   "adres": "Yukarı Kayabası Mah.adliye Cad. Bina No:1/E Nıgde",
-   "tarif": "",
-   "tel": "03882321012",
-   "enlem": 37.970085,
-   "boylam": 34.674677,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-sudenaz-eczanesi"
-  },
-  {
-   "il": "Niğde",
    "ilce": "Ulukışla",
    "semt": "",
    "ad": "Bilge Eczanesi",
@@ -9828,20 +9786,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-cigdem-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Çatalçam Eczanesi",
-   "adres": "Güzelyurt Mah. Atatürk Bulvarı 7.kısım No:64/A",
-   "tarif": "",
-   "tel": "03624671702",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-catalcam-eczanesi"
   },
   {
    "il": "Samsun",

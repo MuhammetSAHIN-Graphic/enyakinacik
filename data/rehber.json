@@ -1120,7 +1120,8 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-13"
   ],
   "adres": "Ömer Durak Cad. No:42/7",
   "tarif": "",
@@ -11993,7 +11994,8 @@
    "2026-11-29",
    "2026-12-04",
    "2026-12-08",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Hastane Cad.no:2 Ulukısla/Nıgde",
   "tarif": "",
@@ -12735,7 +12737,8 @@
   "ilce": "Vezirköprü",
   "ilk": "2026-11-29",
   "gunler": [
-   "2026-11-29"
+   "2026-11-29",
+   "2026-12-13"
   ],
   "adres": "Fazıl Ahmet Paşa Mah. 121. Sok. No:34/1",
   "tarif": "",
@@ -16520,7 +16523,8 @@
   "ilk": "2026-12-01",
   "gunler": [
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-13"
   ],
   "adres": "Oba Mah.fidanlık Cad.yeni Devlet Hastanesi Karşısı No:9/B-C Alanya",
   "tarif": "",
@@ -16668,7 +16672,8 @@
    "2026-12-02",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Mentese Mh. Cumhurıyet Cd. No:4/A Kalkan",
   "tarif": "",
@@ -16686,7 +16691,8 @@
    "2026-12-02",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Kınık Mah.göl Cad.küçük Sanayi Sitesi E Blk.no:30-5/1",
   "tarif": "",
@@ -24778,7 +24784,8 @@
    "2026-12-02",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "İstiklal Mahallesi Şehit Abdulkadir Tanık Caddesi Sıhhatli Sokak No:42/2",
   "tarif": "",
@@ -24814,7 +24821,8 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-10",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-13"
   ],
   "adres": "Yeni Çarşı Mahallesi 100. Yıl Caddesi No:25 Çamardı",
   "tarif": "",
@@ -24831,7 +24839,8 @@
    "2026-12-01",
    "2026-12-02",
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-13"
   ],
   "adres": "Çiftçi Mahallesi Cumhuriyet Caddesi No:12/A",
   "tarif": "",
@@ -25298,7 +25307,8 @@
    "2026-12-02",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Cumhuriyet Meydanı. No:38/B",
   "tarif": "",
@@ -25424,7 +25434,8 @@
   "ilk": "2026-12-01",
   "gunler": [
    "2026-12-01",
-   "2026-12-02"
+   "2026-12-02",
+   "2026-12-13"
   ],
   "adres": "Medrese Mah. Atatürk Sk. No:11/A",
   "tarif": "",
@@ -25486,7 +25497,8 @@
    "2026-12-01",
    "2026-12-02",
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-13"
   ],
   "adres": "19 Mayıs Mah. Adnan Menderes Cad. No:73/A",
   "tarif": "",
@@ -25504,7 +25516,8 @@
    "2026-12-02",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Bahşi Mah. Gaziler Cad. No:66/A",
   "tarif": "",
@@ -25536,7 +25549,8 @@
    "2026-12-01",
    "2026-12-02",
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-13"
   ],
   "adres": "Cumhuriyet Mah.ismet İnönü Bulvarı No:12/2",
   "tarif": "",
@@ -25553,7 +25567,8 @@
    "2026-12-01",
    "2026-12-02",
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-13"
   ],
   "adres": "Orta Mah. Musa Küçükkurt Cad. No:2/A",
   "tarif": "",
@@ -25672,7 +25687,8 @@
    "2026-12-01",
    "2026-12-02",
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-13"
   ],
   "adres": "Yalı Mah.atatürk Cad. Hastane Sok. No:1/A",
   "tarif": "",
@@ -25705,7 +25721,8 @@
    "2026-12-02",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Merkez Mah. Plevne Cad. No:47/B",
   "tarif": "",
@@ -25723,7 +25740,8 @@
    "2026-12-02",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Merkez Mah. Cumhuriyet Cad. No:12/A",
   "tarif": "",
@@ -25758,7 +25776,8 @@
    "2026-12-02",
    "2026-12-05",
    "2026-12-06",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Güzelyurt Mah.cumhuriyet Cad.no:10/B",
   "tarif": "",
@@ -28805,7 +28824,8 @@
   "ilk": "2026-12-03",
   "gunler": [
    "2026-12-03",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Konaklı Mah. Fatih Cad. No:156/A Alanya",
   "tarif": "",
@@ -38958,7 +38978,8 @@
   "ilce": "Aksu",
   "ilk": "2026-12-04",
   "gunler": [
-   "2026-12-04"
+   "2026-12-04",
+   "2026-12-13"
   ],
   "adres": "Altıntaş Mah. Kardeş Kentler Cad. No:71 Ae Aksu Antalya (Köfteci Yusuf Karşısı, Maydonoz Döner Yanı)",
   "tarif": "",
@@ -48635,7 +48656,8 @@
   "ilk": "2026-12-04",
   "gunler": [
    "2026-12-04",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-13"
   ],
   "adres": "Karşıyaka Mah. 3934 Sok. No:60ab Kepez Antalya Sakarya Bulvarı Erdem Beyazıt Kültür Merkezi Karşısı Laçin Fırın Arkası Cihangir Kafe Karşısı",
   "tarif": "",
@@ -61110,7 +61132,8 @@
   "ilk": "2026-12-05",
   "gunler": [
    "2026-12-05",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "adres": "İnön Cad. Demircilik Mah. No:19 Turunçova",
   "tarif": "",
@@ -61487,7 +61510,8 @@
   "ilk": "2026-12-05",
   "gunler": [
    "2026-12-05",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-13"
   ],
   "adres": "Yeni Cami Mah. Lise Cad. No:84/A",
   "tarif": "",
@@ -62977,7 +63001,8 @@
   "ilk": "2026-12-07",
   "gunler": [
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-13"
   ],
   "adres": "Kanal Mah. Halide Edip Cad.vitale Hastanesi Yanı Mskm Karşısı.dokuma/Kepez/Antalya",
   "tarif": "",
@@ -63203,7 +63228,8 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-13"
   ],
   "adres": "Şeker Mah. Kenan Evren Cad. No:15",
   "tarif": "",
@@ -63234,7 +63260,8 @@
   "gunler": [
    "2026-12-07",
    "2026-12-08",
-   "2026-12-10"
+   "2026-12-10",
+   "2026-12-13"
   ],
   "adres": "Karakas Mah.fevzı Çakmak Bulvarı.no:44 Ptt Yanı",
   "tarif": "",
@@ -63271,7 +63298,8 @@
    "2026-12-07",
    "2026-12-08",
    "2026-12-09",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-13"
   ],
   "adres": "Hamdibey Mah. İğneada Cad. No:30/A",
   "tarif": "",
@@ -63315,7 +63343,8 @@
   "ilk": "2026-12-07",
   "gunler": [
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-13"
   ],
   "adres": "Camiikebir Mah. Erol Olgaçlı Cad. 22/B",
   "tarif": "",
@@ -63434,7 +63463,8 @@
   "ilk": "2026-12-07",
   "gunler": [
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-13"
   ],
   "adres": "Kuzey Yıldızı Mah. Şehit Mesut Birinci Cad. Venüs Sokak No:3",
   "tarif": "",
@@ -63539,7 +63569,8 @@
   "ilk": "2026-12-07",
   "gunler": [
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-13"
   ],
   "adres": "19 Mayıs Mah. Hacı Ali Ekinci Bul.no:30/1 A",
   "tarif": "",
@@ -64019,7 +64050,8 @@
   "ilk": "2026-12-08",
   "gunler": [
    "2026-12-08",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "*(Gece Saat 02:00'a Kadar Açık)* Belek Mah. Belek Cad. 27 Sok. No:1/1 Serik/Antalya",
   "tarif": "",
@@ -64212,7 +64244,8 @@
   "ilk": "2026-12-08",
   "gunler": [
    "2026-12-08",
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Cumhurıyet Cad.no:1/A",
   "tarif": "",
@@ -64614,7 +64647,8 @@
   "ilce": "Korkuteli",
   "ilk": "2026-12-09",
   "gunler": [
-   "2026-12-09"
+   "2026-12-09",
+   "2026-12-13"
   ],
   "adres": "Kıremıtlı Mh. Burdur Cd. Toykara Is Merkezı 22/5",
   "tarif": "",
@@ -65213,7 +65247,8 @@
   "ilk": "2026-12-10",
   "gunler": [
    "2026-12-10",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-13"
   ],
   "adres": "İstiklal Mah. Rasih Kaplan Cad. No:7oa Belediye İş Merkezi Zemin Kat Gazipaşa/Antalya",
   "tarif": "",
@@ -65721,7 +65756,8 @@
   "ilk": "2026-12-10",
   "gunler": [
    "2026-12-10",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-13"
   ],
   "adres": "Kırazlık Çay Mah. Degırmenbası Cad.no:128a",
   "tarif": "",
@@ -67194,6 +67230,608 @@
   "adres": "Çamlıca Mah.erol Demirkol Cad.no:2",
   "tarif": "",
   "tel": "03683157635",
+  "enlem": null,
+  "boylam": null
+ },
+ "antalya-alanya-aydin-eczanesi": {
+  "ad": "Aydın Eczanesi",
+  "il": "Antalya",
+  "ilce": "Alanya",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Mahmutlar Mah. Barbaros Cad. No:39/B Alanya / Antalya",
+  "tarif": "",
+  "tel": "05514755197",
+  "enlem": 36.493945,
+  "boylam": 32.090993
+ },
+ "antalya-alanya-ayyuce-eczanesi": {
+  "ad": "Ayyüce Eczanesi",
+  "il": "Antalya",
+  "ilce": "Alanya",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Saray Mah. Başkent Hastanesi Yanı No:13 Alanya",
+  "tarif": "",
+  "tel": "02425111561",
+  "enlem": 36.5469069824,
+  "boylam": 31.9938537966
+ },
+ "antalya-alanya-berna-akcalioglu-eczanesi": {
+  "ad": "Berna Akçalıoğlu Eczanesi",
+  "il": "Antalya",
+  "ilce": "Alanya",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Saray Mah.stad Cad.no:9/C Alanyaanadolu Can Hastanesi Doğu Çaprazı Tadım Tantuni Yanı",
+  "tarif": "",
+  "tel": "02425130555",
+  "enlem": 36.55363734795711,
+  "boylam": 31.992042660713196
+ },
+ "antalya-demre-oncul-eczanesi": {
+  "ad": "Öncül Eczanesi",
+  "il": "Antalya",
+  "ilce": "Demre",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Gökyazı Mah. Noel Baba Cad. No:23/A Demre",
+  "tarif": "",
+  "tel": "02428716142",
+  "enlem": 36.2463655371,
+  "boylam": 29.9872209399
+ },
+ "antalya-dosemealti-ozgu-eczanesi": {
+  "ad": "Özgü Eczanesi",
+  "il": "Antalya",
+  "ilce": "Döşemealtı",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Yeniköy Mah.551 Sokak.no:11/13 Döşemealtı Yeniköy Stadının Yanı",
+  "tarif": "",
+  "tel": "02424212280",
+  "enlem": 37.02817566461992,
+  "boylam": 30.59719204902649
+ },
+ "antalya-finike-yeni-finike-eczanesi": {
+  "ad": "Yeni Finike Eczanesi",
+  "il": "Antalya",
+  "ilce": "Finike",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Kum Mah. İnönü 2 Cad.no:10a/D Finike / Antalya",
+  "tarif": "",
+  "tel": "02428554710",
+  "enlem": 36.29507860868375,
+  "boylam": 30.142125114798546
+ },
+ "antalya-kas-onur-eczanesi": {
+  "ad": "Onur Eczanesi",
+  "il": "Antalya",
+  "ilce": "Kaş",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Atatürk Bulv. No:1",
+  "tarif": "",
+  "tel": "02428364302",
+  "enlem": 36.1995725521,
+  "boylam": 29.6396220186
+ },
+ "antalya-kemer-mesut-eczanesi": {
+  "ad": "Mesut Eczanesi",
+  "il": "Antalya",
+  "ilce": "Kemer",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Yeni Devlet Hastanesi Yani ( Antalya-Mugla Karayolu Üstü )",
+  "tarif": "",
+  "tel": "02428144676",
+  "enlem": 36.6150582997278,
+  "boylam": 30.55024266242981
+ },
+ "antalya-kemer-roza-eczanesi": {
+  "ad": "Roza Eczanesi",
+  "il": "Antalya",
+  "ilce": "Kemer",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Beldibi Mah.4037 Sok.3/A Kemer (Sgk Anlaşması Yoktur)",
+  "tarif": "",
+  "tel": "02428240121",
+  "enlem": 36.49926413475459,
+  "boylam": 30.527854406654868
+ },
+ "antalya-kepez-banu-yalcin-eczanesi": {
+  "ad": "Banu Yalçın Eczanesi",
+  "il": "Antalya",
+  "ilce": "Kepez",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Mehmet Akif Ersoy Mah. Mehmet Atay Cad. 6758 Sok.15 Katlı Binadan 500 Metre Batıda, Bim Arkası",
+  "tarif": "",
+  "tel": "02423394117",
+  "enlem": 36.92414807134278,
+  "boylam": 30.721462815999985
+ },
+ "antalya-kepez-demir-eczanesi": {
+  "ad": "Demir Eczanesi",
+  "il": "Antalya",
+  "ilce": "Kepez",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Şafak Mahallesi Akdeniz Sanayi Sitesi (Yalnızca 1 Ve 2 Nolu Girişler Açıktır) Camii Ve Düğün Salonu Arkası Aile Hekimliği Karşısı",
+  "tarif": "",
+  "tel": "02422216362",
+  "enlem": 36.9240494361257,
+  "boylam": 30.637457370758057
+ },
+ "antalya-kepez-kolsuz-eczanesi": {
+  "ad": "Kolsuz Eczanesi",
+  "il": "Antalya",
+  "ilce": "Kepez",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Fevzi Çakmak Mah. 6194 Sok. Miraç Apt.10/6 Kepez Antalya (Süleyman Akbıyık Sağlık Ocağı Karşısı)",
+  "tarif": "",
+  "tel": "02423256969",
+  "enlem": 36.94072126382412,
+  "boylam": 30.70232927799225
+ },
+ "antalya-konyaalti-ozguven-eczanesi": {
+  "ad": "Özgüven Eczanesi",
+  "il": "Antalya",
+  "ilce": "Konyaaltı",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Altınkum Mah.gazi Mustafa Kemal Bul.özayhan Apt.no:38/A Tivak Market Çaprazı Konyaaltı",
+  "tarif": "",
+  "tel": "02422280869",
+  "enlem": 36.86661341899601,
+  "boylam": 30.632462918957643
+ },
+ "antalya-konyaalti-venus-eczanesi": {
+  "ad": "Venüs Eczanesi",
+  "il": "Antalya",
+  "ilce": "Konyaaltı",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Hurma Mah. 252 Sk. No: 54/A Konyaaltı(Çelebi Market Sağınızdayken Düz Devam Edince 450 M İleride)",
+  "tarif": "",
+  "tel": "05421180776",
+  "enlem": 36.856208061545274,
+  "boylam": 30.596232556448737
+ },
+ "antalya-kumluca-durdas-eczanesi": {
+  "ad": "Durdaş Eczanesi",
+  "il": "Antalya",
+  "ilce": "Kumluca",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Baglık Mh. Jandarma Sk. Muslu 3 Ap.",
+  "tarif": "",
+  "tel": "02428878020",
+  "enlem": 36.36795622762267,
+  "boylam": 30.285299866949572
+ },
+ "antalya-manavgat-serkan-eczanesi": {
+  "ad": "Serkan Eczanesi",
+  "il": "Antalya",
+  "ilce": "Manavgat",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Aşağıhisar Mah. Hisar Cad. No:19/B Manavgat Antalya",
+  "tarif": "",
+  "tel": "05513595707",
+  "enlem": 36.784203,
+  "boylam": 31.445823
+ },
+ "antalya-manavgat-sahin-eczanesi": {
+  "ad": "Şahin Eczanesi",
+  "il": "Antalya",
+  "ilce": "Manavgat",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Hastane Cad.",
+  "tarif": "",
+  "tel": "02427432778",
+  "enlem": 36.791419975394156,
+  "boylam": 31.44059121608734
+ },
+ "antalya-muratpasa-bulvar-eczanesi": {
+  "ad": "Bulvar Eczanesi",
+  "il": "Antalya",
+  "ilce": "Muratpaşa",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Etiler Mah.882 Sk.no:19/A Muratpaşa (Mevlana Lokantısı Arkası Özel Medipleks Tıp Merkezi Karşısı)",
+  "tarif": "",
+  "tel": "02423445306",
+  "enlem": 36.90036923868552,
+  "boylam": 30.70929631640907
+ },
+ "antalya-muratpasa-guzeloba-eczanesi": {
+  "ad": "Güzeloba Eczanesi",
+  "il": "Antalya",
+  "ilce": "Muratpaşa",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Güzeloba Mah. Havaalanı Cad.2m Migros Kavşağından Rus Okuluna Doğru Giderken..(.güzeloba İlkokulu Karşısı)",
+  "tarif": "",
+  "tel": "02423494651",
+  "enlem": 36.86407339441814,
+  "boylam": 30.786764822761597
+ },
+ "antalya-muratpasa-hanimeli-eczanesi": {
+  "ad": "Hanımeli Eczanesi",
+  "il": "Antalya",
+  "ilce": "Muratpaşa",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Altındağ Mah. Güllük Cad. No 69/A Muratpaşa Antalya (Ring Hotel Yanı)",
+  "tarif": "",
+  "tel": "05050391515",
+  "enlem": 36.89037155469951,
+  "boylam": 30.69494308374514
+ },
+ "antalya-muratpasa-kiymet-eczanesi": {
+  "ad": "Kıymet Eczanesi",
+  "il": "Antalya",
+  "ilce": "Muratpaşa",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Egıtım Arastırma Hast.kuzeyı Bayındır Mah.antalya Kolejı Jandarma Yolu Üzerı",
+  "tarif": "",
+  "tel": "02422382238",
+  "enlem": 36.8968642337,
+  "boylam": 30.6726363988
+ },
+ "antalya-muratpasa-kiraz-eczanesi": {
+  "ad": "Kiraz Eczanesi",
+  "il": "Antalya",
+  "ilce": "Muratpaşa",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Çaybaşı Mah. Değirmenönü Cad. 125a Muratpaşa Hacı Dudu Mehmet Gebizli İmam Hatip Lisesi Karşısı",
+  "tarif": "",
+  "tel": "02423122455",
+  "enlem": 36.886204,
+  "boylam": 30.727063
+ },
+ "antalya-muratpasa-koyum-eczanesi": {
+  "ad": "Köyüm Eczanesi",
+  "il": "Antalya",
+  "ilce": "Muratpaşa",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Yeşilbahçe Mah. 1450 Sok. 35/A Muratpaşa Antalya",
+  "tarif": "",
+  "tel": "05313354101",
+  "enlem": 36.871042,
+  "boylam": 30.726317
+ },
+ "antalya-muratpasa-sarikum-eczanesi": {
+  "ad": "Sarıkum Eczanesi",
+  "il": "Antalya",
+  "ilce": "Muratpaşa",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Fener Mah. 1968 Sok. Leşenoğlu Apt.no:5/A Terracity Arkası Ticaret Borsası Semt Polikiliniği Karşısı Muratpaşa",
+  "tarif": "",
+  "tel": "02423238446",
+  "enlem": 36.85330158682137,
+  "boylam": 30.757295787334442
+ },
+ "antalya-serik-belek-eczanesi": {
+  "ad": "Belek Eczanesi",
+  "il": "Antalya",
+  "ilce": "Serik",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Merkez Mh. 2026 Sok. Devlet Hastanesı Karsısı No:17/A",
+  "tarif": "",
+  "tel": "02427221066",
+  "enlem": 36.92016825346822,
+  "boylam": 31.087875366210938
+ },
+ "kirklareli-luleburgaz-hande-eczanesi": {
+  "ad": "Hande Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Lüleburgaz",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Yeni Mahalle Emrullah Efendi Cad. 6/B Lüleburgaz",
+  "tarif": "",
+  "tel": "02884120205",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-balkan-eczanesi": {
+  "ad": "Balkan Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Demirtaş Mh. Karaumur Cad.no:28/A Uçarlar Kız Pansiyonu Yanı",
+  "tarif": "",
+  "tel": "02882125458",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-celik-eczanesi": {
+  "ad": "Çelık Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Hacı Hasan Mah.fatıh Cad.no:66/C",
+  "tarif": "",
+  "tel": "02885123287",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-reyhan-eczanesi": {
+  "ad": "Reyhan Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Atatürk Mah. İstanbul Cad. 195/A",
+  "tarif": "",
+  "tel": "05015393930",
+  "enlem": null,
+  "boylam": null
+ },
+ "nigde-bor-ozenc-eczanesi": {
+  "ad": "Özenç Eczanesi",
+  "il": "Niğde",
+  "ilce": "Bor",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Orta Mah. Belediye Cad. No:31",
+  "tarif": "",
+  "tel": "03882210986",
+  "enlem": 37.892051,
+  "boylam": 34.559737
+ },
+ "nigde-merkez-gunes-eczanesi": {
+  "ad": "Güneş Eczanesi",
+  "il": "Niğde",
+  "ilce": "Merkez",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Kale Mah. Ayhan Şahenk Bulv. Bankalar Caddesi Ziraat Bankası Karşısı Garanti Bankası Yanı No:16/A",
+  "tarif": "",
+  "tel": "03882333639",
+  "enlem": 37.971301,
+  "boylam": 34.677852
+ },
+ "nigde-merkez-ozturk-eczanesi": {
+  "ad": "Öztürk Eczanesi",
+  "il": "Niğde",
+  "ilce": "Merkez",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Kumluca Mah. Hastaneler Cad.",
+  "tarif": "",
+  "tel": "03882210203",
+  "enlem": 37.969988,
+  "boylam": 34.644239
+ },
+ "samsun-atakum-cakirlar-eczanesi": {
+  "ad": "Çakırlar Eczanesi",
+  "il": "Samsun",
+  "ilce": "Atakum",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Yalı Mah. Atatürk Bulvarı No:263/B",
+  "tarif": "",
+  "tel": "03624577799",
+  "enlem": null,
+  "boylam": null
+ },
+ "samsun-atakum-defne-eczanesi": {
+  "ad": "Defne Eczanesi",
+  "il": "Samsun",
+  "ilce": "Atakum",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Mevlana Mah. Abdullah Gül Bulv. No:83/B",
+  "tarif": "",
+  "tel": "03624070049",
+  "enlem": null,
+  "boylam": null
+ },
+ "samsun-atakum-sule-eczanesi": {
+  "ad": "Şule Eczanesi",
+  "il": "Samsun",
+  "ilce": "Atakum",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Yenimahalle Mah. Ali Gaffar Okkan Cad. No.62/B",
+  "tarif": "",
+  "tel": "03625033377",
+  "enlem": null,
+  "boylam": null
+ },
+ "samsun-bafra-derman-eczanesi": {
+  "ad": "Derman Eczanesi",
+  "il": "Samsun",
+  "ilce": "Bafra",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Gaziosmanpaşa Mah. Stad Cad. No:85",
+  "tarif": "",
+  "tel": "03625370408",
+  "enlem": null,
+  "boylam": null
+ },
+ "samsun-ilkadim-aytac-eczanesi": {
+  "ad": "Aytaç Eczanesi",
+  "il": "Samsun",
+  "ilce": "İlkadım",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Rasathane Mah.100.yıl Bulvarı Dr.kamil Cad. No:80",
+  "tarif": "",
+  "tel": "03622305079",
+  "enlem": null,
+  "boylam": null
+ },
+ "samsun-ilkadim-celik-eczanesi": {
+  "ad": "Çelik Eczanesi",
+  "il": "Samsun",
+  "ilce": "İlkadım",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Derebahçe Mah. Kafkas Cad. No:114 B/1",
+  "tarif": "",
+  "tel": "03622366300",
+  "enlem": null,
+  "boylam": null
+ },
+ "samsun-ilkadim-uzun-eczanesi": {
+  "ad": "Uzun Eczanesi",
+  "il": "Samsun",
+  "ilce": "İlkadım",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Ulugazi Mah. 100.yıl Bulvarı No:118",
+  "tarif": "",
+  "tel": "03624200372",
+  "enlem": null,
+  "boylam": null
+ },
+ "samsun-merkez-cemre-eczanesi": {
+  "ad": "Cemre Eczanesi",
+  "il": "Samsun",
+  "ilce": "Merkez",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Yeni Mah. Okulak Sok.no:15",
+  "tarif": "",
+  "tel": "03682615705",
+  "enlem": null,
+  "boylam": null
+ },
+ "samsun-terme-elmas-eczanesi": {
+  "ad": "Elmas Eczanesi",
+  "il": "Samsun",
+  "ilce": "Terme",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Cumhuriyet Mah. Kemer Cad. No:5/2",
+  "tarif": "",
+  "tel": "03628769294",
+  "enlem": null,
+  "boylam": null
+ },
+ "sinop-boyabat-yeni-eczanesi": {
+  "ad": "Yeni Eczanesi",
+  "il": "Sinop",
+  "ilce": "Boyabat",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Camikebir Mah. Adnan Menderes Bulvarı 43/E",
+  "tarif": "",
+  "tel": "03683142044",
+  "enlem": null,
+  "boylam": null
+ },
+ "sinop-gerze-guclu-eczanesi": {
+  "ad": "Güçlü Eczanesi",
+  "il": "Sinop",
+  "ilce": "Gerze",
+  "ilk": "2026-12-13",
+  "gunler": [
+   "2026-12-13"
+  ],
+  "adres": "Yeni Mah. Fatih Caddesi No:57",
+  "tarif": "",
+  "tel": "03687181778",
   "enlem": null,
   "boylam": null
  }

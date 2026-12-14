@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-13T13:18",
+ "guncelleme": "2026-12-14T05:12",
  "kayitlar": [
   {
    "il": "Adana",
@@ -7327,20 +7327,6 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Balkan Eczanesi",
-   "adres": "Demirtaş Mh. Karaumur Cad.no:28/A Uçarlar Kız Pansiyonu Yanı",
-   "tarif": "",
-   "tel": "02882125458",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-balkan-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Barıs Eczanesi",
    "adres": "Karakas Mah.fevzı Çakmak Bulvarı.no:44 Ptt Yanı",
    "tarif": "",
@@ -9371,20 +9357,6 @@
    "il": "Niğde",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Güneş Eczanesi",
-   "adres": "Kale Mah. Ayhan Şahenk Bulv. Bankalar Caddesi Ziraat Bankası Karşısı Garanti Bankası Yanı No:16/A",
-   "tarif": "",
-   "tel": "03882333639",
-   "enlem": 37.971301,
-   "boylam": 34.677852,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-gunes-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Öztürk Eczanesi",
    "adres": "Kumluca Mah. Hastaneler Cad.",
    "tarif": "",
@@ -9786,20 +9758,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-asarcik-asarcik-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum",
-   "semt": "",
-   "ad": "Çakırlar Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı No:263/B",
-   "tarif": "",
-   "tel": "03624577799",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-cakirlar-eczanesi"
   },
   {
    "il": "Samsun",

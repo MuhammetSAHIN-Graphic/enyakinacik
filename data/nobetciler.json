@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T17:38",
+ "guncelleme": "2026-12-17T22:21",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -854,20 +854,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-melek-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Çakırlar Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı No:263/B",
-   "tarif": "",
-   "tel": "03624577799",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-cakirlar-eczanesi"
   },
   {
    "il": "Samsun",

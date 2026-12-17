@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-17T22:21",
+ "guncelleme": "2026-12-18T02:04",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -577,34 +577,6 @@
   },
   {
    "il": "Kırklareli",
-   "ilce": "Lüleburgaz",
-   "semt": "",
-   "ad": "Yaşam Eczanesi",
-   "adres": "Yıldız Mh. Eski Bedir Cd. No:95/C Lüleburgaz",
-   "tarif": "",
-   "tel": "02885024970",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-luleburgaz-yasam-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Alkan Eczanesi",
-   "adres": "Akalar Mahallesı Yahsıbey Sokak No:18-20 A 3 Nolu Sağlık Ocağı Karşısı",
-   "tarif": "",
-   "tel": "02882123111",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-alkan-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
    "ad": "Alpullu Eczanesi",
@@ -756,20 +728,6 @@
    "not": "",
    "oda": 53,
    "id": "nigde-ciftlik-ciftlik-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Çaglar Eczanesi",
-   "adres": "Kale Mah. Istasyon Cad. Grand Otel Karşısı No: 1 B",
-   "tarif": "",
-   "tel": "03882325170",
-   "enlem": 37.969634,
-   "boylam": 34.677352,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-caglar-eczanesi"
   },
   {
    "il": "Niğde",

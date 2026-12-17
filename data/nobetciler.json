@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-16T21:23",
+ "guncelleme": "2026-12-17T03:38",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -551,20 +551,6 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Balkan Eczanesi",
-   "adres": "Demirtaş Mh. Karaumur Cad.no:28/A Uçarlar Kız Pansiyonu Yanı",
-   "tarif": "",
-   "tel": "02882125458",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-balkan-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Basak Eczanesi",
    "adres": "Hamdı Bey Mahallesı Cumhurıyet Meydanı No:11/B",
    "tarif": "",
@@ -616,20 +602,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-merkez-ferhat-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Kaymaz Eczanesi",
-   "adres": "Yıldız Mah. İbrahim Erol Sok. No:13-A",
-   "tarif": "",
-   "tel": "02884154882",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-kaymaz-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -742,20 +714,6 @@
    "not": "",
    "oda": 53,
    "id": "nigde-ciftlik-deniz-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Ali Önder Eczanesi",
-   "adres": "Kale Mah. Selçuklu Cad. No:17/F Nıgde",
-   "tarif": "",
-   "tel": "03882338833",
-   "enlem": 37.964499,
-   "boylam": 34.674744,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-ali-onder-eczanesi"
   },
   {
    "il": "Niğde",

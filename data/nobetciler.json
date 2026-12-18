@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T19:30",
+ "guncelleme": "2026-12-18T23:48",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -854,20 +854,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-sefa-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Taflan Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı 8. Kısım No:67/A",
-   "tarif": "",
-   "tel": "03624670268",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-taflan-eczanesi"
   },
   {
    "il": "Samsun",

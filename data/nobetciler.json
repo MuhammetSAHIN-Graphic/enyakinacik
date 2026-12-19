@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T21:03",
+ "guncelleme": "2026-12-20T00:41",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -579,20 +579,6 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Aylin Eczanesi",
-   "adres": "Yıldız Mah. Büklüm Cad.no:18- 20 Ba",
-   "tarif": "",
-   "tel": "02885024148",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-aylin-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Büyük Mandıra Eczanesi",
    "adres": "Büyük Mandıra Kasabası Hatıp Mah.atatürk Cad.no:111",
    "tarif": "",
@@ -644,20 +630,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-merkez-ece-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Onur Eczanesi",
-   "adres": "Yayla Mah. Namazgah Cad.no:123 Dükkan 3 Eğitim Ve Araştırma Hastanesi Karşısı",
-   "tarif": "",
-   "tel": "02882123156",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-onur-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -728,20 +700,6 @@
    "not": "",
    "oda": 53,
    "id": "nigde-ciftlik-derya-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Mutlu Eczanesi",
-   "adres": "Pasakapı Cad.nurı Kasap Apt Altı No:7 Nıgde",
-   "tarif": "",
-   "tel": "03882325020",
-   "enlem": 37.969268,
-   "boylam": 34.678571,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-mutlu-eczanesi"
   },
   {
    "il": "Niğde",

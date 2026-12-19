@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T16:43",
+ "guncelleme": "2026-12-19T21:03",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -565,20 +565,6 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Alpullu Eczanesi",
-   "adres": "Şeker Mah. Kenan Evren Cad. No:15",
-   "tarif": "",
-   "tel": "02885232222",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-alpullu-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Anıl Eczanesi",
    "adres": "Yayla Mh.çamlık Cad.no.78 Eğitim Ve Araştırma Hastanesi Karşısı",
    "tarif": "",
@@ -840,20 +826,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-zehra-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Çatalçam Eczanesi",
-   "adres": "Güzelyurt Mah. Atatürk Bulvarı 7.kısım No:64/A",
-   "tarif": "",
-   "tel": "03624671702",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-catalcam-eczanesi"
   },
   {
    "il": "Samsun",

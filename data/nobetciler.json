@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T23:48",
+ "guncelleme": "2026-12-19T03:54",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -649,20 +649,6 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Gürpınar Eczanesi",
-   "adres": "Siteler Mah. Nazif Balkan Cad. İhsan Malkoç Dedeoğlu Apt. No:31/D",
-   "tarif": "",
-   "tel": "02885022600",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-gurpinar-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Mutlu Eczanesi",
    "adres": "Gazi Kemal Mah.mustafa Kemal Bulvarı No:99/A",
    "tarif": "",
@@ -686,20 +672,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-merkez-nergiz-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Okumus Eczanesi",
-   "adres": "Karakaş Mah. Şehit Komiser Yrd. Selim Sarıkaya Cad. No:1/A Öğretmenevi Ve Saat Kulesi Çaprazı",
-   "tarif": "",
-   "tel": "02882124420",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-okumus-eczanesi"
   },
   {
    "il": "Niğde",
@@ -770,20 +742,6 @@
    "not": "",
    "oda": 53,
    "id": "nigde-merkez-esra-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Levent Eczanesi",
-   "adres": "Kale Mah. Bankalar Cad.no:28 C Nıgde",
-   "tarif": "",
-   "tel": "03882131504",
-   "enlem": 37.972158,
-   "boylam": 34.678466,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-levent-eczanesi"
   },
   {
    "il": "Niğde",

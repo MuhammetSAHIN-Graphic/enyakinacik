@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T21:58",
+ "guncelleme": "2026-12-21T01:49",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -565,20 +565,6 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Adea Eczanesi",
-   "adres": "Yayla Mah. Çamlık Cad. 47/1b -2 Kırklareli",
-   "tarif": "",
-   "tel": "02885020204",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-adea-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Aydın Eczanesi",
    "adres": "Devlet Mah. Zıraat Bahçe Sok.no:7",
    "tarif": "",
@@ -747,20 +733,6 @@
    "il": "Niğde",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Ayşe Nur Eczanesi",
-   "adres": "Efendibey Mah. Öğretmen Ali Eken Sok. Bina No:21 Bağımsız Bölüm No:3",
-   "tarif": "",
-   "tel": "03885027100",
-   "enlem": 37.97867,
-   "boylam": 34.682573,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-ayse-nur-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Beste Eczanesi",
    "adres": "Kumluca Mah. Şifa Sok. No:18/19",
    "tarif": "",
@@ -840,20 +812,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-cakir-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum",
-   "semt": "",
-   "ad": "Taflan Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı 8. Kısım No:67/A",
-   "tarif": "",
-   "tel": "03624670268",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-taflan-eczanesi"
   },
   {
    "il": "Samsun",

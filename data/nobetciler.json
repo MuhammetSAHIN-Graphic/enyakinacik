@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T16:47",
+ "guncelleme": "2026-12-20T21:58",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -565,6 +565,34 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
+   "ad": "Adea Eczanesi",
+   "adres": "Yayla Mah. Çamlık Cad. 47/1b -2 Kırklareli",
+   "tarif": "",
+   "tel": "02885020204",
+   "enlem": null,
+   "boylam": null,
+   "not": "",
+   "oda": 40,
+   "id": "kirklareli-merkez-adea-eczanesi"
+  },
+  {
+   "il": "Kırklareli",
+   "ilce": "Merkez",
+   "semt": "",
+   "ad": "Aydın Eczanesi",
+   "adres": "Devlet Mah. Zıraat Bahçe Sok.no:7",
+   "tarif": "",
+   "tel": "02883183376",
+   "enlem": null,
+   "boylam": null,
+   "not": "",
+   "oda": 40,
+   "id": "kirklareli-merkez-aydin-eczanesi"
+  },
+  {
+   "il": "Kırklareli",
+   "ilce": "Merkez",
+   "semt": "",
    "ad": "Basak Eczanesi",
    "adres": "Hamdı Bey Mahallesı Cumhurıyet Meydanı No:11/B",
    "tarif": "",
@@ -630,6 +658,20 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-merkez-ozgiray-eczanesi"
+  },
+  {
+   "il": "Kırklareli",
+   "ilce": "Merkez",
+   "semt": "",
+   "ad": "Serkan Eczanesi",
+   "adres": "Yayla Mah. Çamlık Cad. 47/1b(Z06) Eğitim Ve Araştırma Hastanesi Yanı",
+   "tarif": "",
+   "tel": "02882124962",
+   "enlem": null,
+   "boylam": null,
+   "not": "",
+   "oda": 40,
+   "id": "kirklareli-merkez-serkan-eczanesi"
   },
   {
    "il": "Kırklareli",

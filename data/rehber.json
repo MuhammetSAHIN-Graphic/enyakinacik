@@ -56060,7 +56060,8 @@
   "gunler": [
    "2026-12-04",
    "2026-12-05",
-   "2026-12-06"
+   "2026-12-06",
+   "2026-12-20"
   ],
   "adres": "Yayla Mah. Çamlık Cad. 47/1b -2 Kırklareli",
   "tarif": "",
@@ -64429,7 +64430,8 @@
   "ilk": "2026-12-07",
   "gunler": [
    "2026-12-07",
-   "2026-12-08"
+   "2026-12-08",
+   "2026-12-20"
   ],
   "adres": "Devlet Mah. Zıraat Bahçe Sok.no:7",
   "tarif": "",
@@ -72961,6 +72963,20 @@
   "adres": "Esentepe Mah. Alparslan Türkeş Caddesi No:80/10",
   "tarif": "",
   "tel": "05015315355",
+  "enlem": null,
+  "boylam": null
+ },
+ "kirklareli-merkez-serkan-eczanesi": {
+  "ad": "Serkan Eczanesi",
+  "il": "Kırklareli",
+  "ilce": "Merkez",
+  "ilk": "2026-12-20",
+  "gunler": [
+   "2026-12-20"
+  ],
+  "adres": "Yayla Mah. Çamlık Cad. 47/1b(Z06) Eğitim Ve Araştırma Hastanesi Yanı",
+  "tarif": "",
+  "tel": "02882124962",
   "enlem": null,
   "boylam": null
  }

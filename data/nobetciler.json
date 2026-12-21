@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T14:11",
+ "guncelleme": "2026-12-21T23:27",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -523,43 +523,29 @@
    "il": "Antalya",
    "ilce": "Serik",
    "semt": "",
-   "ad": "Belek Center Eczanesi",
-   "adres": "Belek Mah. Turizm Cad. No:45a/B Serik Antalya (Sgk Anlaşması Yoktur)",
+   "ad": "Eken Eczanesi",
+   "adres": "Atatürk Cad. D Blok No:3 Belek (Sgk Anlaşması Yoktur)",
    "tarif": "",
-   "tel": "02427151035",
-   "enlem": 36.862705,
-   "boylam": 31.054445,
+   "tel": "02427151800",
+   "enlem": 36.86197029207985,
+   "boylam": 31.05763712672336,
    "not": "",
    "oda": 10,
-   "id": "antalya-serik-belek-center-eczanesi"
+   "id": "antalya-serik-eken-eczanesi"
   },
   {
    "il": "Antalya",
    "ilce": "Serik",
    "semt": "",
-   "ad": "Girne Eczanesi",
-   "adres": "Merkez Mh. Namık Kemal Cd. 2190 Sok. 9a (2 Nolu Sağlık Ocağı Karşısı)",
+   "ad": "Yağcı Eczanesi",
+   "adres": "Merkez Mah. Atatürk Cad. No:48 Serik Antalya",
    "tarif": "",
-   "tel": "02427221345",
-   "enlem": 36.9203419459755,
-   "boylam": 31.096882224082947,
+   "tel": "02427223414",
+   "enlem": 36.91683,
+   "boylam": 31.102307,
    "not": "",
    "oda": 10,
-   "id": "antalya-serik-girne-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Babaeski",
-   "semt": "",
-   "ad": "Sıla Eczanesi",
-   "adres": "Gazi Kemal Mah. Gazi Mustafa Kemal Bulvarı No:91/A-B Babaeski",
-   "tarif": "",
-   "tel": "02885128373",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-babaeski-sila-eczanesi"
+   "id": "antalya-serik-yagci-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -574,20 +560,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-merkez-alpullu-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Dalca Eczanesi",
-   "adres": "Camıkebır Mah.erol Olgaçlı Cd. No:2/H",
-   "tarif": "",
-   "tel": "02886151007",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-dalca-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -854,20 +826,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-nihan-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Çakırlar Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı No:263/B",
-   "tarif": "",
-   "tel": "03624577799",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-cakirlar-eczanesi"
   },
   {
    "il": "Samsun",

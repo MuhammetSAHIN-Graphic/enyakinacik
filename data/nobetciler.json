@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T23:27",
+ "guncelleme": "2026-12-22T05:24",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -565,20 +565,6 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Demet Dalca Eczanesi",
-   "adres": "Pınar Mahallesi 1215. Sok. Zemin Kat Kırklareli Kaya Palas Hotel Yanı",
-   "tarif": "",
-   "tel": "02882141002",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-demet-dalca-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Deniz Eczanesi",
    "adres": "Yenı Mah.atatürk Cad.no:16-B Büyükkarıştıran Beldesi",
    "tarif": "",
@@ -660,20 +646,6 @@
    "id": "kirklareli-merkez-serap-eczanesi"
   },
   {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Yenigün Eczanesi",
-   "adres": "Siteler Mahallesi Nazif Balkan Cd. No:29 / A",
-   "tarif": "",
-   "tel": "02884156363",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-yenigun-eczanesi"
-  },
-  {
    "il": "Niğde",
    "ilce": "Altunhisar",
    "semt": "",
@@ -728,20 +700,6 @@
    "not": "",
    "oda": 53,
    "id": "nigde-ciftlik-basaran-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Emir Eczanesi",
-   "adres": "İlhanlı Mah. 95. Sok. No:91/C",
-   "tarif": "",
-   "tel": "03882320912",
-   "enlem": 37.959867,
-   "boylam": 34.695216,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-emir-eczanesi"
   },
   {
    "il": "Niğde",

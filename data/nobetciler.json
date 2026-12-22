@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T20:14",
+ "guncelleme": "2026-12-23T01:26",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -593,20 +593,6 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Çisem Arslan Eczanesi",
-   "adres": "Karakaş Mah. Mahmut Esat Bozkurt Cad. No:3 Eski Devlet Hastanesi Karşısı)",
-   "tarif": "",
-   "tel": "02882124400",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-cisem-arslan-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Damla Eczanesi",
    "adres": "Karakaş Mah. Şehit Komiser Yrd. Selim Sarıkaya Cad. No: 9a",
    "tarif": "",
@@ -688,20 +674,6 @@
    "id": "kirklareli-merkez-nergiz-eczanesi"
   },
   {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Reyhan Eczanesi",
-   "adres": "Atatürk Mah. İstanbul Cad. 195/A",
-   "tarif": "",
-   "tel": "05015393930",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-reyhan-eczanesi"
-  },
-  {
    "il": "Niğde",
    "ilce": "Altunhisar",
    "semt": "",
@@ -772,20 +744,6 @@
    "id": "nigde-merkez-eris-eczanesi"
   },
   {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Yurteri Eczanesi",
-   "adres": "Yukarı Kayabaşı Mah. Süleyman Fethi Cad. Sanduvaç Apt. No:69/C",
-   "tarif": "",
-   "tel": "03882324747",
-   "enlem": 37.971008,
-   "boylam": 34.672476,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-yurteri-eczanesi"
-  },
-  {
    "il": "Samsun",
    "ilce": "Alaçam",
    "semt": "",
@@ -840,20 +798,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-yeni-atakum-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Taflan Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı 8. Kısım No:67/A",
-   "tarif": "",
-   "tel": "03624670268",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-taflan-eczanesi"
   },
   {
    "il": "Samsun",

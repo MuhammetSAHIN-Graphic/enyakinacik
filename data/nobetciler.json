@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T13:53",
+ "guncelleme": "2026-12-23T21:13",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -854,20 +854,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-mila-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Çatalçam Eczanesi",
-   "adres": "Güzelyurt Mah. Atatürk Bulvarı 7.kısım No:64/A",
-   "tarif": "",
-   "tel": "03624671702",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-catalcam-eczanesi"
   },
   {
    "il": "Samsun",

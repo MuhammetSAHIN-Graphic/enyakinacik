@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T21:13",
+ "guncelleme": "2026-12-24T02:30",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -549,20 +549,6 @@
   },
   {
    "il": "Kırklareli",
-   "ilce": "Lüleburgaz",
-   "semt": "",
-   "ad": "İlaç Evi Eczanesi",
-   "adres": "Hürriyet Mah. Güven Sok. No:13/B Lüleburgaz",
-   "tarif": "",
-   "tel": "02884152929",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-luleburgaz-ilac-evi-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
    "ad": "Alpullu Eczanesi",
@@ -630,20 +616,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-merkez-duroglu-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "İkizler Eczanesi",
-   "adres": "Karakaş Mah. Mahmut Esat Bozkurt Cad. 13/A Kırklareli",
-   "tarif": "",
-   "tel": "02882141145",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-ikizler-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -756,20 +728,6 @@
    "not": "",
    "oda": 53,
    "id": "nigde-ciftlik-ciftlik-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Atıcı Eczanesi",
-   "adres": "Pasakapı Cad.no:35",
-   "tarif": "",
-   "tel": "03882333351",
-   "enlem": 37.972374,
-   "boylam": 34.679812,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-atici-eczanesi"
   },
   {
    "il": "Niğde",

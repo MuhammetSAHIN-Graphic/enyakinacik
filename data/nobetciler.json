@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T22:15",
+ "guncelleme": "2026-12-25T02:46",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -549,20 +549,6 @@
   },
   {
    "il": "Kırklareli",
-   "ilce": "Lüleburgaz",
-   "semt": "",
-   "ad": "Sinem Eczanesi",
-   "adres": "Hürriyet Mah. Murat Hüdavendigar Cad. No:26/B Lüleburgaz",
-   "tarif": "",
-   "tel": "02884122033",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-luleburgaz-sinem-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
    "ad": "Balıklı Eczanesi",
@@ -649,20 +635,6 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Hakan Eczanesi",
-   "adres": "İstasyon Mah. 20. Edirne Sok. 7-A/9nolu Sağlık Ocağı Ve Devlet Su İşleri Karşısı",
-   "tarif": "",
-   "tel": "02882731515",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-hakan-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
    "ad": "Işılay Eczanesi",
    "adres": "Özerler Mh. Fatih Cd. No:14/A Vakıfbank Karşısı Torkan İş Merkezi Girişi",
    "tarif": "",
@@ -742,20 +714,6 @@
    "not": "",
    "oda": 53,
    "id": "nigde-camardi-camardi-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Eroglu Eczanesi",
-   "adres": "Kale Mah. Istasyon Cad. No:7/B Nıgde",
-   "tarif": "",
-   "tel": "03882333001",
-   "enlem": 37.969365,
-   "boylam": 34.678053,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-eroglu-eczanesi"
   },
   {
    "il": "Niğde",

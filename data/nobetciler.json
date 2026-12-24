@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T14:56",
+ "guncelleme": "2026-12-24T22:15",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -688,6 +688,20 @@
    "id": "kirklareli-merkez-nergiz-eczanesi"
   },
   {
+   "il": "Kırklareli",
+   "ilce": "Merkez",
+   "semt": "",
+   "ad": "Özer Eczanesi",
+   "adres": "Hacı Hasan Mah.fatıh Cad.no:84",
+   "tarif": "",
+   "tel": "02885121921",
+   "enlem": null,
+   "boylam": null,
+   "not": "",
+   "oda": 40,
+   "id": "kirklareli-merkez-ozer-eczanesi"
+  },
+  {
    "il": "Niğde",
    "ilce": "Altunhisar",
    "semt": "",
@@ -826,20 +840,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-volkan-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Çakırlar Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı No:263/B",
-   "tarif": "",
-   "tel": "03624577799",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-cakirlar-eczanesi"
   },
   {
    "il": "Samsun",

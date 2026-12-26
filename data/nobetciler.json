@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T23:52",
+ "guncelleme": "2026-12-26T04:45",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -549,20 +549,6 @@
   },
   {
    "il": "Kırklareli",
-   "ilce": "Lüleburgaz",
-   "semt": "",
-   "ad": "İpek Eczanesi",
-   "adres": "Hürrıyet Mah.güven Sokak No:21/A Lüleburgaz",
-   "tarif": "",
-   "tel": "02884150081",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-luleburgaz-ipek-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
    "ad": "Alpullu Eczanesi",
@@ -593,10 +579,10 @@
    "il": "Kırklareli",
    "ilce": "Merkez",
    "semt": "",
-   "ad": "Denız Eczanesi",
-   "adres": "Karakas Mah.şehit Komiser Yardımcısı Selim Sarıkaya Cd. No:25",
+   "ad": "Deniz Eczanesi",
+   "adres": "Yenı Mah.atatürk Cad.no:16-B Büyükkarıştıran Beldesi",
    "tarif": "",
-   "tel": "02882146030",
+   "tel": "02884361516",
    "enlem": null,
    "boylam": null,
    "not": "",
@@ -728,20 +714,6 @@
    "not": "",
    "oda": 53,
    "id": "nigde-ciftlik-derya-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Arslan Eczanesi",
-   "adres": "Aşağı Kaybaşı Mahallesi Gazeteci İsmet Sayın Cad. Bina No:37/2c",
-   "tarif": "",
-   "tel": "03885028181",
-   "enlem": 37.964576,
-   "boylam": 34.654418,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-arslan-eczanesi"
   },
   {
    "il": "Niğde",

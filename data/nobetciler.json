@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T23:36",
+ "guncelleme": "2026-12-27T03:01",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -551,20 +551,6 @@
    "il": "Kırklareli",
    "ilce": "Lüleburgaz",
    "semt": "",
-   "ad": "Ersin Eczanesi",
-   "adres": "Özerler Mah. Edirne Cad. No:3-A Lüleburgaz",
-   "tarif": "",
-   "tel": "02884171861",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-luleburgaz-ersin-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Lüleburgaz",
-   "semt": "",
    "ad": "Turgut Eczanesi",
    "adres": "Atatürk Mah. Meltem Sok. 1/A Lüleburgaz",
    "tarif": "",
@@ -574,20 +560,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-luleburgaz-turgut-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Adea Eczanesi",
-   "adres": "Yayla Mah. Çamlık Cad. 47/1b -2 Kırklareli",
-   "tarif": "",
-   "tel": "02885020204",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-adea-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -770,20 +742,6 @@
    "not": "",
    "oda": 53,
    "id": "nigde-merkez-aycelen-eczanesi"
-  },
-  {
-   "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Dogruer Eczanesi",
-   "adres": "Kale Mah. Bankalar Cad.4/B",
-   "tarif": "",
-   "tel": "03882327836",
-   "enlem": 37.970472,
-   "boylam": 34.67726,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-dogruer-eczanesi"
   },
   {
    "il": "Niğde",

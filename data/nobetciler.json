@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T22:08",
+ "guncelleme": "2026-12-28T02:15",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -688,20 +688,6 @@
    "id": "kirklareli-merkez-serap-eczanesi"
   },
   {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Şifa Eczanesi",
-   "adres": "İstasyon Mh. 1181. Sk. No:9/7-8 Meriç Kolejinin Arkası 7 Nolu Sağlık Ocağı Karşısı",
-   "tarif": "",
-   "tel": "02882142535",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-sifa-eczanesi"
-  },
-  {
    "il": "Niğde",
    "ilce": "Altunhisar",
    "semt": "",
@@ -773,20 +759,6 @@
   },
   {
    "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Ömür Eczanesi",
-   "adres": "Kale Mah. Dr.hüseyin Ülkü Cad. No:21/D",
-   "tarif": "",
-   "tel": "03882321980",
-   "enlem": 37.968184,
-   "boylam": 34.675674,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-omur-eczanesi"
-  },
-  {
-   "il": "Niğde",
    "ilce": "Ulukışla",
    "semt": "",
    "ad": "Bilge Eczanesi",
@@ -826,20 +798,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-asarcik-ozyurek-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum",
-   "semt": "",
-   "ad": "Çatalçam Eczanesi",
-   "adres": "Güzelyurt Mah. Atatürk Bulvarı 7.kısım No:64/A",
-   "tarif": "",
-   "tel": "03624671702",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-catalcam-eczanesi"
   },
   {
    "il": "Samsun",

@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T15:24",
+ "guncelleme": "2026-12-29T02:07",
  "kayitlar": [
   {
    "il": "Antalya",
@@ -551,20 +551,6 @@
    "il": "Kırklareli",
    "ilce": "Lüleburgaz",
    "semt": "",
-   "ad": "Erman Eczanesi",
-   "adres": "Yılmaz Mahallesı Edirne Caddesı No:20-A Lüleburgaz",
-   "tarif": "",
-   "tel": "02884173550",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-luleburgaz-erman-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Lüleburgaz",
-   "semt": "",
    "ad": "Yaşar Eczanesi",
    "adres": "Atatürk Mah. İstanbul Cad. No:183/A Lüleburgaz",
    "tarif": "",
@@ -644,20 +630,6 @@
    "not": "",
    "oda": 40,
    "id": "kirklareli-merkez-ferhat-eczanesi"
-  },
-  {
-   "il": "Kırklareli",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Güneş Eczanesi",
-   "adres": "Karakaş Mah.cumhuriyet Cd. No:12 Akbank Yanı",
-   "tarif": "",
-   "tel": "02882122277",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 40,
-   "id": "kirklareli-merkez-gunes-eczanesi"
   },
   {
    "il": "Kırklareli",
@@ -773,20 +745,6 @@
   },
   {
    "il": "Niğde",
-   "ilce": "Merkez",
-   "semt": "",
-   "ad": "Teksin Eczanesi",
-   "adres": "Kale Mah. Dr. Sami Yağız Cad. Macit İş Hanı No:5/D",
-   "tarif": "",
-   "tel": "03882321830",
-   "enlem": 37.968871,
-   "boylam": 34.676167,
-   "not": "00:00'A KADAR NÖBETÇİDİR",
-   "oda": 53,
-   "id": "nigde-merkez-teksin-eczanesi"
-  },
-  {
-   "il": "Niğde",
    "ilce": "Ulukışla",
    "semt": "",
    "ad": "Altunsu Eczanesi",
@@ -854,20 +812,6 @@
    "not": "",
    "oda": 6,
    "id": "samsun-atakum-organik-eczanesi"
-  },
-  {
-   "il": "Samsun",
-   "ilce": "Atakum Sayfiye",
-   "semt": "",
-   "ad": "Çakırlar Eczanesi",
-   "adres": "Yalı Mah. Atatürk Bulvarı No:263/B",
-   "tarif": "",
-   "tel": "03624577799",
-   "enlem": null,
-   "boylam": null,
-   "not": "",
-   "oda": 6,
-   "id": "samsun-atakum-sayfiye-cakirlar-eczanesi"
   },
   {
    "il": "Samsun",
